@@ -1,5 +1,5 @@
 HOLE-BY-HOLE DETAIL,,,,,,,,,
-"Event: Hero World Challenge (401850982) | Success: 20 | Failed: 0 | Updated: 12/5/2026, 10:13:33 AM",,,,,,,,,
+"Event: Hero World Challenge (401850982) | Success: 20 | Failed: 0 | Updated: 12/5/2026, 10:58:34 AM",,,,,,,,,
 ,,,,,,,,,
 Player,Player ID,Round,Hole,Par,Strokes,Score Type,To Par,Round Score,Round To Par
 Xander Schauffele,10140,1,1,4,4,Par,E,66,-6
@@ -110,6 +110,9 @@ Robert MacIntyre,11378,2,15,5,4,Birdie,-1,75,+3
 Robert MacIntyre,11378,2,16,4,11,Other,OTHER,75,+3
 Robert MacIntyre,11378,2,17,3,3,Par,E,75,+3
 Robert MacIntyre,11378,2,18,4,3,Birdie,-1,75,+3
+Robert MacIntyre,11378,3,1,4,4,Par,E,13,+1
+Robert MacIntyre,11378,3,2,3,4,Bogey,+1,13,+1
+Robert MacIntyre,11378,3,3,5,5,Par,E,13,+1
 Rickie Fowler,3702,1,1,4,4,Par,E,68,-4
 Rickie Fowler,3702,1,2,3,3,Par,E,68,-4
 Rickie Fowler,3702,1,3,5,4,Birdie,-1,68,-4
@@ -146,6 +149,7 @@ Rickie Fowler,3702,2,15,5,4,Birdie,-1,74,+2
 Rickie Fowler,3702,2,16,4,4,Par,E,74,+2
 Rickie Fowler,3702,2,17,3,3,Par,E,74,+2
 Rickie Fowler,3702,2,18,4,6,Double Bogey,+2,74,+2
+Rickie Fowler,3702,3,1,4,4,Par,E,4,E
 Akshay Bhatia,4419142,1,1,4,5,Bogey,+1,74,+2
 Akshay Bhatia,4419142,1,2,3,2,Birdie,-1,74,+2
 Akshay Bhatia,4419142,1,3,5,4,Birdie,-1,74,+2
@@ -182,6 +186,8 @@ Akshay Bhatia,4419142,2,15,5,4,Birdie,-1,69,-3
 Akshay Bhatia,4419142,2,16,4,4,Par,E,69,-3
 Akshay Bhatia,4419142,2,17,3,3,Par,E,69,-3
 Akshay Bhatia,4419142,2,18,4,4,Par,E,69,-3
+Akshay Bhatia,4419142,3,1,4,5,Bogey,+1,8,+1
+Akshay Bhatia,4419142,3,2,3,3,Par,E,8,+1
 Cameron Young,4425906,1,1,4,4,Par,E,70,-2
 Cameron Young,4425906,1,2,3,3,Par,E,70,-2
 Cameron Young,4425906,1,3,5,4,Birdie,-1,70,-2
@@ -290,6 +296,9 @@ Tom Kim,4602673,2,15,5,4,Birdie,-1,74,+2
 Tom Kim,4602673,2,16,4,5,Bogey,+1,74,+2
 Tom Kim,4602673,2,17,3,3,Par,E,74,+2
 Tom Kim,4602673,2,18,4,3,Birdie,-1,74,+2
+Tom Kim,4602673,3,1,4,5,Bogey,+1,11,-1
+Tom Kim,4602673,3,2,3,3,Par,E,11,-1
+Tom Kim,4602673,3,3,5,3,Eagle,-2,11,-1
 Tiger Woods,462,1,1,4,5,Bogey,+1,77,+5
 Tiger Woods,462,1,2,3,3,Par,E,77,+5
 Tiger Woods,462,1,3,5,4,Birdie,-1,77,+5
@@ -326,6 +335,9 @@ Tiger Woods,462,2,15,5,4,Birdie,-1,75,+3
 Tiger Woods,462,2,16,4,4,Par,E,75,+3
 Tiger Woods,462,2,17,3,3,Par,E,75,+3
 Tiger Woods,462,2,18,4,4,Par,E,75,+3
+Tiger Woods,462,3,1,4,6,Double Bogey,+2,13,+1
+Tiger Woods,462,3,2,3,2,Birdie,-1,13,+1
+Tiger Woods,462,3,3,5,5,Par,E,13,+1
 Chris Gotterup,4690755,1,1,4,4,Par,E,73,+1
 Chris Gotterup,4690755,1,2,3,3,Par,E,73,+1
 Chris Gotterup,4690755,1,3,5,4,Birdie,-1,73,+1
@@ -362,6 +374,8 @@ Chris Gotterup,4690755,2,15,5,4,Birdie,-1,70,-2
 Chris Gotterup,4690755,2,16,4,4,Par,E,70,-2
 Chris Gotterup,4690755,2,17,3,4,Bogey,+1,70,-2
 Chris Gotterup,4690755,2,18,4,4,Par,E,70,-2
+Chris Gotterup,4690755,3,1,4,4,Par,E,7,E
+Chris Gotterup,4690755,3,2,3,3,Par,E,7,E
 Justin Thomas,4848,1,1,4,4,Par,E,75,+3
 Justin Thomas,4848,1,2,3,3,Par,E,75,+3
 Justin Thomas,4848,1,3,5,5,Par,E,75,+3
@@ -434,6 +448,7 @@ Michael Brennan,4921329,2,15,5,5,Par,E,73,+1
 Michael Brennan,4921329,2,16,4,5,Bogey,+1,73,+1
 Michael Brennan,4921329,2,17,3,3,Par,E,73,+1
 Michael Brennan,4921329,2,18,4,4,Par,E,73,+1
+Michael Brennan,4921329,3,1,4,3,Birdie,-1,3,-1
 Jacob Bridgeman,5054388,1,1,4,3,Birdie,-1,74,+2
 Jacob Bridgeman,5054388,1,2,3,3,Par,E,74,+2
 Jacob Bridgeman,5054388,1,3,5,4,Birdie,-1,74,+2
