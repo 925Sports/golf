@@ -1,5 +1,5 @@
 HOLE-BY-HOLE DETAIL,,,,,,,,,
-"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/10/2026, 6:44:24 PM",,,,,,,,,
+"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/10/2026, 6:59:25 PM",,,,,,,,,
 ,,,,,,,,,
 Player,Player ID,Round,Hole,Par,Strokes,Score Type,To Par,Round Score,Round To Par
 Cole Hammer,10047,1,10,4,4,Par,E,67,-3
@@ -1479,11 +1479,11 @@ Joey Vrzich,5125010,1,16,4,4,Par,E,68,-2
 Joey Vrzich,5125010,1,17,4,3,Birdie,-1,68,-2
 Joey Vrzich,5125010,1,18,4,4,Par,E,68,-2
 Ben Carr,5132256,1,1,4,4,Par,E,70,E
-Ben Carr,5132256,1,2,4,3,Birdie,+2,70,E
+Ben Carr,5132256,1,2,4,3,Birdie,-1,70,E
 Ben Carr,5132256,1,3,3,3,Par,E,70,E
 Ben Carr,5132256,1,4,5,5,Par,E,70,E
 Ben Carr,5132256,1,5,4,4,Par,E,70,E
-Ben Carr,5132256,1,6,3,4,Bogey,-1,70,E
+Ben Carr,5132256,1,6,3,4,Bogey,+1,70,E
 Ben Carr,5132256,1,7,4,4,Par,E,70,E
 Ben Carr,5132256,1,8,4,4,Par,E,70,E
 Ben Carr,5132256,1,9,4,4,Par,E,70,E
