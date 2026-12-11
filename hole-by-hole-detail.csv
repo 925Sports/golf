@@ -1,5 +1,5 @@
 HOLE-BY-HOLE DETAIL,,,,,,,,,
-"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/11/2026, 7:15:06 AM",,,,,,,,,
+"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/11/2026, 8:15:11 AM",,,,,,,,,
 ,,,,,,,,,
 Player,Player ID,Round,Hole,Par,Strokes,Score Type,To Par,Round Score,Round To Par
 Cole Hammer,10047,1,10,4,4,Par,E,67,-3
@@ -56,6 +56,7 @@ Corey Pereira,10138,1,15,3,3,Par,E,73,+3
 Corey Pereira,10138,1,16,4,4,Par,E,73,+3
 Corey Pereira,10138,1,17,4,4,Par,E,73,+3
 Corey Pereira,10138,1,18,4,4,Par,E,73,+3
+Corey Pereira,10138,2,10,4,4,Par,E,4,E
 Julian Suri,10195,1,10,4,4,Par,E,68,-2
 Julian Suri,10195,1,11,3,4,Bogey,+1,68,-2
 Julian Suri,10195,1,12,4,4,Par,E,68,-2
@@ -128,6 +129,7 @@ Jeremy Paul,10588,1,6,4,5,Bogey,+1,69,-1
 Jeremy Paul,10588,1,7,4,4,Par,E,69,-1
 Jeremy Paul,10588,1,8,4,4,Par,E,69,-1
 Jeremy Paul,10588,1,9,4,4,Par,E,69,-1
+Jeremy Paul,10588,2,1,4,4,Par,E,4,E
 Matthieu Pavon,10596,1,10,4,5,Bogey,+1,67,-3
 Matthieu Pavon,10596,1,11,3,3,Par,E,67,-3
 Matthieu Pavon,10596,1,12,4,4,Par,E,67,-3
@@ -164,6 +166,7 @@ Thomas Rosenmueller,10793,1,15,3,3,Par,E,67,-3
 Thomas Rosenmueller,10793,1,16,4,4,Par,E,67,-3
 Thomas Rosenmueller,10793,1,17,4,3,Birdie,-1,67,-3
 Thomas Rosenmueller,10793,1,18,4,4,Par,E,67,-3
+Thomas Rosenmueller,10793,2,10,4,3,Birdie,-1,3,-1
 Cam Davis,10863,1,1,4,5,Bogey,+1,74,+4
 Cam Davis,10863,1,2,4,4,Par,E,74,+4
 Cam Davis,10863,1,3,3,3,Par,E,74,+4
@@ -200,6 +203,9 @@ Trevor Cone,10933,1,15,3,4,Bogey,+1,71,+1
 Trevor Cone,10933,1,16,4,4,Par,E,71,+1
 Trevor Cone,10933,1,17,4,4,Par,E,71,+1
 Trevor Cone,10933,1,18,4,5,Bogey,+1,71,+1
+Trevor Cone,10933,2,10,4,4,Par,E,11,E
+Trevor Cone,10933,2,11,3,3,Par,E,11,E
+Trevor Cone,10933,2,12,4,4,Par,E,11,E
 Jimmy Stanger,10990,1,10,4,5,Bogey,+1,69,-1
 Jimmy Stanger,10990,1,11,5,4,Birdie,-1,69,-1
 Jimmy Stanger,10990,1,12,3,4,Bogey,+1,69,-1
@@ -236,6 +242,8 @@ Will Cannon,10996,1,6,3,4,Bogey,+1,69,-1
 Will Cannon,10996,1,7,4,4,Par,E,69,-1
 Will Cannon,10996,1,8,4,4,Par,E,69,-1
 Will Cannon,10996,1,9,4,4,Par,E,69,-1
+Will Cannon,10996,2,1,5,5,Par,E,8,E
+Will Cannon,10996,2,2,3,3,Par,E,8,E
 Mason Andersen,11096,1,1,5,5,Par,E,72,+2
 Mason Andersen,11096,1,2,3,4,Bogey,+1,72,+2
 Mason Andersen,11096,1,3,4,4,Par,E,72,+2
@@ -344,6 +352,8 @@ Max McGreevy,11383,1,6,4,3,Birdie,-1,67,-3
 Max McGreevy,11383,1,7,4,3,Birdie,-1,67,-3
 Max McGreevy,11383,1,8,4,5,Bogey,+1,67,-3
 Max McGreevy,11383,1,9,4,4,Par,E,67,-3
+Max McGreevy,11383,2,1,4,4,Par,E,8,E
+Max McGreevy,11383,2,2,4,4,Par,E,8,E
 Rico Hoey,11385,1,10,4,4,Par,E,68,-2
 Rico Hoey,11385,1,11,5,4,Birdie,-1,68,-2
 Rico Hoey,11385,1,12,3,3,Par,E,68,-2
@@ -416,6 +426,7 @@ Bronson Burgoon,1626,1,6,3,3,Par,E,69,-1
 Bronson Burgoon,1626,1,7,4,3,Birdie,-1,69,-1
 Bronson Burgoon,1626,1,8,4,5,Bogey,+1,69,-1
 Bronson Burgoon,1626,1,9,4,3,Birdie,-1,69,-1
+Bronson Burgoon,1626,2,1,5,5,Par,E,5,E
 Brice Garnett,2283,1,10,4,4,Par,E,69,-1
 Brice Garnett,2283,1,11,5,5,Par,E,69,-1
 Brice Garnett,2283,1,12,3,4,Bogey,+1,69,-1
@@ -524,6 +535,8 @@ Ryo Ishikawa,4047,1,15,4,4,Par,E,71,+1
 Ryo Ishikawa,4047,1,16,5,5,Par,E,71,+1
 Ryo Ishikawa,4047,1,17,4,3,Birdie,-1,71,+1
 Ryo Ishikawa,4047,1,18,4,4,Par,E,71,+1
+Ryo Ishikawa,4047,2,10,4,3,Birdie,-1,7,-2
+Ryo Ishikawa,4047,2,11,5,4,Birdie,-1,7,-2
 S.Y. Noh,4267,1,10,4,5,Bogey,+1,70,E
 S.Y. Noh,4267,1,11,3,3,Par,E,70,E
 S.Y. Noh,4267,1,12,4,4,Par,E,70,E
@@ -596,6 +609,9 @@ Patrick Fishburn,4358083,1,6,4,4,Par,E,71,+1
 Patrick Fishburn,4358083,1,7,4,3,Birdie,-1,71,+1
 Patrick Fishburn,4358083,1,8,4,4,Par,E,71,+1
 Patrick Fishburn,4358083,1,9,4,3,Birdie,-1,71,+1
+Patrick Fishburn,4358083,2,1,4,4,Par,E,12,+1
+Patrick Fishburn,4358083,2,2,4,5,Bogey,+1,12,+1
+Patrick Fishburn,4358083,2,3,3,3,Par,E,12,+1
 John VanDerLaan,4361934,1,1,5,4,Birdie,-1,68,-2
 John VanDerLaan,4361934,1,2,3,2,Birdie,-1,68,-2
 John VanDerLaan,4361934,1,3,4,4,Par,E,68,-2
@@ -704,6 +720,7 @@ Vince Whaley,4408315,1,6,4,5,Bogey,+1,69,-1
 Vince Whaley,4408315,1,7,4,4,Par,E,69,-1
 Vince Whaley,4408315,1,8,4,4,Par,E,69,-1
 Vince Whaley,4408315,1,9,4,4,Par,E,69,-1
+Vince Whaley,4408315,2,1,4,4,Par,E,4,E
 Jeffrey Kang,4408318,1,10,4,5,Bogey,+1,70,E
 Jeffrey Kang,4408318,1,11,3,3,Par,E,70,E
 Jeffrey Kang,4408318,1,12,4,4,Par,E,70,E
@@ -758,6 +775,9 @@ Takumi Kanaya,4410612,1,6,4,3,Birdie,-1,70,E
 Takumi Kanaya,4410612,1,7,4,4,Par,E,70,E
 Takumi Kanaya,4410612,1,8,4,4,Par,E,70,E
 Takumi Kanaya,4410612,1,9,4,4,Par,E,70,E
+Takumi Kanaya,4410612,2,1,4,3,Birdie,-1,11,E
+Takumi Kanaya,4410612,2,2,4,5,Bogey,+1,11,E
+Takumi Kanaya,4410612,2,3,3,3,Par,E,11,E
 Dylan Wu,4423323,1,1,5,5,Par,E,66,-4
 Dylan Wu,4423323,1,2,3,2,Birdie,-1,66,-4
 Dylan Wu,4423323,1,3,4,3,Birdie,-1,66,-4
@@ -812,6 +832,9 @@ Patrick Flavin,4426186,1,15,3,3,Par,E,71,+1
 Patrick Flavin,4426186,1,16,4,3,Birdie,-1,71,+1
 Patrick Flavin,4426186,1,17,4,4,Par,E,71,+1
 Patrick Flavin,4426186,1,18,4,5,Bogey,+1,71,+1
+Patrick Flavin,4426186,2,10,4,4,Par,E,11,E
+Patrick Flavin,4426186,2,11,3,3,Par,E,11,E
+Patrick Flavin,4426186,2,12,4,4,Par,E,11,E
 Will Gordon,4565482,1,1,5,5,Par,E,68,-2
 Will Gordon,4565482,1,2,3,2,Birdie,-1,68,-2
 Will Gordon,4565482,1,3,4,4,Par,E,68,-2
@@ -830,6 +853,10 @@ Will Gordon,4565482,1,15,4,4,Par,E,68,-2
 Will Gordon,4565482,1,16,5,5,Par,E,68,-2
 Will Gordon,4565482,1,17,4,4,Par,E,68,-2
 Will Gordon,4565482,1,18,4,5,Bogey,+1,68,-2
+Will Gordon,4565482,2,10,4,4,Par,E,16,E
+Will Gordon,4565482,2,11,5,5,Par,E,16,E
+Will Gordon,4565482,2,12,3,3,Par,E,16,E
+Will Gordon,4565482,2,13,4,4,Par,E,16,E
 Nicolo Galletti,4570136,1,1,4,4,Par,E,72,+2
 Nicolo Galletti,4570136,1,2,4,4,Par,E,72,+2
 Nicolo Galletti,4570136,1,3,3,3,Par,E,72,+2
@@ -902,6 +929,7 @@ Tyson Alexander,4633,1,6,3,3,Par,E,71,+1
 Tyson Alexander,4633,1,7,4,4,Par,E,71,+1
 Tyson Alexander,4633,1,8,4,4,Par,E,71,+1
 Tyson Alexander,4633,1,9,4,4,Par,E,71,+1
+Tyson Alexander,4633,2,1,5,5,Par,E,5,E
 Ben Martin,4638,1,1,5,5,Par,E,67,-3
 Ben Martin,4638,1,2,3,4,Bogey,+1,67,-3
 Ben Martin,4638,1,3,4,4,Par,E,67,-3
@@ -938,6 +966,8 @@ Daniel Wetterich,4643749,1,6,3,4,Bogey,+1,73,+3
 Daniel Wetterich,4643749,1,7,4,4,Par,E,73,+3
 Daniel Wetterich,4643749,1,8,4,4,Par,E,73,+3
 Daniel Wetterich,4643749,1,9,4,3,Birdie,-1,73,+3
+Daniel Wetterich,4643749,2,1,5,5,Par,E,8,E
+Daniel Wetterich,4643749,2,2,3,3,Par,E,8,E
 James Nicholas,4683800,1,1,4,5,Bogey,+1,76,+6
 James Nicholas,4683800,1,2,4,5,Bogey,+1,76,+6
 James Nicholas,4683800,1,3,3,3,Par,E,76,+6
@@ -956,6 +986,8 @@ James Nicholas,4683800,1,15,3,3,Par,E,76,+6
 James Nicholas,4683800,1,16,4,4,Par,E,76,+6
 James Nicholas,4683800,1,17,4,4,Par,E,76,+6
 James Nicholas,4683800,1,18,4,6,Double Bogey,+2,76,+6
+James Nicholas,4683800,2,10,4,4,Par,E,7,E
+James Nicholas,4683800,2,11,3,3,Par,E,7,E
 Travis Trace,4683965,1,10,4,3,Birdie,-1,64,-6
 Travis Trace,4683965,1,11,5,4,Birdie,-1,64,-6
 Travis Trace,4683965,1,12,3,4,Bogey,+1,64,-6
@@ -1010,6 +1042,8 @@ Parker Coody,4697379,1,6,3,3,Par,E,72,+2
 Parker Coody,4697379,1,7,4,3,Birdie,-1,72,+2
 Parker Coody,4697379,1,8,4,4,Par,E,72,+2
 Parker Coody,4697379,1,9,4,4,Par,E,72,+2
+Parker Coody,4697379,2,1,5,5,Par,E,8,E
+Parker Coody,4697379,2,2,3,3,Par,E,8,E
 Jesper Svensson,4699329,1,1,5,4,Birdie,-1,70,E
 Jesper Svensson,4699329,1,2,3,4,Bogey,+1,70,E
 Jesper Svensson,4699329,1,3,4,5,Bogey,+1,70,E
@@ -1028,6 +1062,7 @@ Jesper Svensson,4699329,1,15,4,4,Par,E,70,E
 Jesper Svensson,4699329,1,16,5,4,Birdie,-1,70,E
 Jesper Svensson,4699329,1,17,4,4,Par,E,70,E
 Jesper Svensson,4699329,1,18,4,4,Par,E,70,E
+Jesper Svensson,4699329,2,10,4,5,Bogey,+1,5,+1
 Sanghun Shin,4700155,1,1,4,4,Par,E,67,-3
 Sanghun Shin,4700155,1,2,4,4,Par,E,67,-3
 Sanghun Shin,4700155,1,3,3,4,Bogey,+1,67,-3
@@ -1064,6 +1099,7 @@ Abel Gallegos,4701571,1,15,4,4,Par,E,71,+1
 Abel Gallegos,4701571,1,16,5,4,Birdie,-1,71,+1
 Abel Gallegos,4701571,1,17,4,5,Bogey,+1,71,+1
 Abel Gallegos,4701571,1,18,4,4,Par,E,71,+1
+Abel Gallegos,4701571,2,10,4,4,Par,E,4,E
 Quade Cummins,4708134,1,1,5,4,Birdie,-1,69,-1
 Quade Cummins,4708134,1,2,3,3,Par,E,69,-1
 Quade Cummins,4708134,1,3,4,3,Birdie,-1,69,-1
@@ -1118,6 +1154,9 @@ Harry Higgs,4844,1,6,3,3,Par,E,70,E
 Harry Higgs,4844,1,7,4,4,Par,E,70,E
 Harry Higgs,4844,1,8,4,4,Par,E,70,E
 Harry Higgs,4844,1,9,4,4,Par,E,70,E
+Harry Higgs,4844,2,1,5,5,Par,E,11,-1
+Harry Higgs,4844,2,2,3,3,Par,E,11,-1
+Harry Higgs,4844,2,3,4,3,Birdie,-1,11,-1
 Chris Korte,4870467,1,10,4,5,Bogey,+1,66,-4
 Chris Korte,4870467,1,11,3,3,Par,E,66,-4
 Chris Korte,4870467,1,12,4,4,Par,E,66,-4
@@ -1262,6 +1301,8 @@ Blaine Hale Jr.,5027435,1,15,3,3,Par,E,76,+6
 Blaine Hale Jr.,5027435,1,16,4,3,Birdie,-1,76,+6
 Blaine Hale Jr.,5027435,1,17,4,4,Par,E,76,+6
 Blaine Hale Jr.,5027435,1,18,4,5,Bogey,+1,76,+6
+Blaine Hale Jr.,5027435,2,10,4,4,Par,E,7,E
+Blaine Hale Jr.,5027435,2,11,3,3,Par,E,7,E
 Santiago de la Fuente,5044433,1,10,4,4,Par,E,72,+2
 Santiago de la Fuente,5044433,1,11,3,5,Double Bogey,+2,72,+2
 Santiago de la Fuente,5044433,1,12,4,2,Eagle,-2,72,+2
@@ -1280,6 +1321,9 @@ Santiago de la Fuente,5044433,1,6,4,5,Bogey,+1,72,+2
 Santiago de la Fuente,5044433,1,7,4,4,Par,E,72,+2
 Santiago de la Fuente,5044433,1,8,4,5,Bogey,+1,72,+2
 Santiago de la Fuente,5044433,1,9,4,5,Bogey,+1,72,+2
+Santiago de la Fuente,5044433,2,1,4,4,Par,E,11,E
+Santiago de la Fuente,5044433,2,2,4,3,Birdie,-1,11,E
+Santiago de la Fuente,5044433,2,3,3,4,Bogey,+1,11,E
 Christiaan Maas,5070143,1,10,4,4,Par,E,69,-1
 Christiaan Maas,5070143,1,11,5,5,Par,E,69,-1
 Christiaan Maas,5070143,1,12,3,3,Par,E,69,-1
@@ -1316,6 +1360,8 @@ Trent Phillips,5075306,1,15,4,4,Par,E,68,-2
 Trent Phillips,5075306,1,16,5,5,Par,E,68,-2
 Trent Phillips,5075306,1,17,4,6,Double Bogey,+2,68,-2
 Trent Phillips,5075306,1,18,4,4,Par,E,68,-2
+Trent Phillips,5075306,2,10,4,4,Par,E,9,E
+Trent Phillips,5075306,2,11,5,5,Par,E,9,E
 Kensei Hirata,5075548,1,10,4,4,Par,E,66,-4
 Kensei Hirata,5075548,1,11,5,4,Birdie,-1,66,-4
 Kensei Hirata,5075548,1,12,3,3,Par,E,66,-4
@@ -1334,6 +1380,9 @@ Kensei Hirata,5075548,1,6,3,3,Par,E,66,-4
 Kensei Hirata,5075548,1,7,4,4,Par,E,66,-4
 Kensei Hirata,5075548,1,8,4,4,Par,E,66,-4
 Kensei Hirata,5075548,1,9,4,3,Birdie,-1,66,-4
+Kensei Hirata,5075548,2,1,5,6,Bogey,+1,12,E
+Kensei Hirata,5075548,2,2,3,3,Par,E,12,E
+Kensei Hirata,5075548,2,3,4,3,Birdie,-1,12,E
 A.J. Ewart,5075652,1,10,4,4,Par,E,73,+3
 A.J. Ewart,5075652,1,11,3,3,Par,E,73,+3
 A.J. Ewart,5075652,1,12,4,3,Birdie,-1,73,+3
@@ -1352,6 +1401,9 @@ A.J. Ewart,5075652,1,6,4,6,Double Bogey,+2,73,+3
 A.J. Ewart,5075652,1,7,4,4,Par,E,73,+3
 A.J. Ewart,5075652,1,8,4,5,Bogey,+1,73,+3
 A.J. Ewart,5075652,1,9,4,4,Par,E,73,+3
+A.J. Ewart,5075652,2,1,4,3,Birdie,-1,9,-2
+A.J. Ewart,5075652,2,2,4,3,Birdie,-1,9,-2
+A.J. Ewart,5075652,2,3,3,3,Par,E,9,-2
 Andrew Beckler,5076005,1,1,5,5,Par,E,72,+2
 Andrew Beckler,5076005,1,2,3,3,Par,E,72,+2
 Andrew Beckler,5076005,1,3,4,5,Bogey,+1,72,+2
@@ -1424,6 +1476,10 @@ Yuta Sugiura,5109769,1,15,4,4,Par,E,73,+3
 Yuta Sugiura,5109769,1,16,5,6,Bogey,+1,73,+3
 Yuta Sugiura,5109769,1,17,4,5,Bogey,+1,73,+3
 Yuta Sugiura,5109769,1,18,4,5,Bogey,+1,73,+3
+Yuta Sugiura,5109769,2,10,4,5,Bogey,+1,18,+2
+Yuta Sugiura,5109769,2,11,5,6,Bogey,+1,18,+2
+Yuta Sugiura,5109769,2,12,3,3,Par,E,18,+2
+Yuta Sugiura,5109769,2,13,4,4,Par,E,18,+2
 Davis Chatfield,5113338,1,1,4,5,Bogey,+1,73,+3
 Davis Chatfield,5113338,1,2,4,4,Par,E,73,+3
 Davis Chatfield,5113338,1,3,3,4,Bogey,+1,73,+3
@@ -1514,6 +1570,7 @@ Nick Gabrelcik,5136186,1,15,3,3,Par,E,68,-2
 Nick Gabrelcik,5136186,1,16,4,4,Par,E,68,-2
 Nick Gabrelcik,5136186,1,17,4,4,Par,E,68,-2
 Nick Gabrelcik,5136186,1,18,4,4,Par,E,68,-2
+Nick Gabrelcik,5136186,2,10,4,4,Par,E,4,E
 Gordon Sargent,5139663,1,10,4,4,Par,E,71,+1
 Gordon Sargent,5139663,1,11,5,5,Par,E,71,+1
 Gordon Sargent,5139663,1,12,3,3,Par,E,71,+1
@@ -1532,6 +1589,8 @@ Gordon Sargent,5139663,1,6,3,4,Bogey,+1,71,+1
 Gordon Sargent,5139663,1,7,4,4,Par,E,71,+1
 Gordon Sargent,5139663,1,8,4,4,Par,E,71,+1
 Gordon Sargent,5139663,1,9,4,4,Par,E,71,+1
+Gordon Sargent,5139663,2,1,5,5,Par,E,9,+1
+Gordon Sargent,5139663,2,2,3,4,Bogey,+1,9,+1
 Ryan Cole,5144000,1,10,4,4,Par,E,69,-1
 Ryan Cole,5144000,1,11,3,3,Par,E,69,-1
 Ryan Cole,5144000,1,12,4,4,Par,E,69,-1
@@ -1550,6 +1609,8 @@ Ryan Cole,5144000,1,6,4,4,Par,E,69,-1
 Ryan Cole,5144000,1,7,4,5,Bogey,+1,69,-1
 Ryan Cole,5144000,1,8,4,4,Par,E,69,-1
 Ryan Cole,5144000,1,9,4,3,Birdie,-1,69,-1
+Ryan Cole,5144000,2,1,4,4,Par,E,8,E
+Ryan Cole,5144000,2,2,4,4,Par,E,8,E
 Yusaku Hosono,5145590,1,10,4,4,Par,E,72,+2
 Yusaku Hosono,5145590,1,11,5,5,Par,E,72,+2
 Yusaku Hosono,5145590,1,12,3,3,Par,E,72,+2
@@ -1694,6 +1755,7 @@ Felipe Alvarez,5196948,1,15,4,5,Bogey,+1,69,-1
 Felipe Alvarez,5196948,1,16,5,4,Birdie,-1,69,-1
 Felipe Alvarez,5196948,1,17,4,4,Par,E,69,-1
 Felipe Alvarez,5196948,1,18,4,4,Par,E,69,-1
+Felipe Alvarez,5196948,2,10,4,4,Par,E,4,E
 Jackson Van Paris,5203535,1,1,5,4,Birdie,-1,67,-3
 Jackson Van Paris,5203535,1,2,3,3,Par,E,67,-3
 Jackson Van Paris,5203535,1,3,4,4,Par,E,67,-3
@@ -1730,6 +1792,9 @@ Neal Shipley,5209442,1,15,3,3,Par,E,76,+6
 Neal Shipley,5209442,1,16,4,5,Bogey,+1,76,+6
 Neal Shipley,5209442,1,17,4,4,Par,E,76,+6
 Neal Shipley,5209442,1,18,4,6,Double Bogey,+2,76,+6
+Neal Shipley,5209442,2,10,4,4,Par,E,13,+2
+Neal Shipley,5209442,2,11,3,4,Bogey,+1,13,+2
+Neal Shipley,5209442,2,12,4,5,Bogey,+1,13,+2
 Jackson Buchanan,5215038,1,1,4,4,Par,E,69,-1
 Jackson Buchanan,5215038,1,2,4,4,Par,E,69,-1
 Jackson Buchanan,5215038,1,3,3,3,Par,E,69,-1
@@ -1784,6 +1849,8 @@ Wells Williams,5215041,1,6,4,4,Par,E,71,+1
 Wells Williams,5215041,1,7,4,3,Birdie,-1,71,+1
 Wells Williams,5215041,1,8,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,1,9,4,4,Par,E,71,+1
+Wells Williams,5215041,2,1,4,5,Bogey,+1,9,+1
+Wells Williams,5215041,2,2,4,4,Par,E,9,+1
 Jake Holbrook,5216650,1,10,4,5,Bogey,+1,73,+3
 Jake Holbrook,5216650,1,11,3,3,Par,E,73,+3
 Jake Holbrook,5216650,1,12,4,3,Birdie,-1,73,+3
@@ -1802,6 +1869,7 @@ Jake Holbrook,5216650,1,6,4,4,Par,E,73,+3
 Jake Holbrook,5216650,1,7,4,4,Par,E,73,+3
 Jake Holbrook,5216650,1,8,4,5,Bogey,+1,73,+3
 Jake Holbrook,5216650,1,9,4,4,Par,E,73,+3
+Jake Holbrook,5216650,2,1,4,4,Par,E,4,E
 John Marshall Butler,5218150,1,1,4,4,Par,E,69,-1
 John Marshall Butler,5218150,1,2,4,3,Birdie,-1,69,-1
 John Marshall Butler,5218150,1,3,3,3,Par,E,69,-1
@@ -1856,6 +1924,9 @@ Jack Lundin,5223194,1,6,3,4,Bogey,+1,68,-2
 Jack Lundin,5223194,1,7,4,4,Par,E,68,-2
 Jack Lundin,5223194,1,8,4,4,Par,E,68,-2
 Jack Lundin,5223194,1,9,4,4,Par,E,68,-2
+Jack Lundin,5223194,2,1,5,5,Par,E,12,E
+Jack Lundin,5223194,2,2,3,3,Par,E,12,E
+Jack Lundin,5223194,2,3,4,4,Par,E,12,E
 Thomas Ponder,5234018,1,1,5,5,Par,E,68,-2
 Thomas Ponder,5234018,1,2,3,3,Par,E,68,-2
 Thomas Ponder,5234018,1,3,4,4,Par,E,68,-2
@@ -1910,6 +1981,7 @@ Matthew Watkins,5268628,1,6,4,4,Par,E,69,-1
 Matthew Watkins,5268628,1,7,4,3,Birdie,-1,69,-1
 Matthew Watkins,5268628,1,8,4,4,Par,E,69,-1
 Matthew Watkins,5268628,1,9,4,4,Par,E,69,-1
+Matthew Watkins,5268628,2,1,4,4,Par,E,4,E
 Patrick Sheehan,5270693,1,10,4,4,Par,E,68,-2
 Patrick Sheehan,5270693,1,11,5,4,Birdie,-1,68,-2
 Patrick Sheehan,5270693,1,12,3,3,Par,E,68,-2
@@ -1928,6 +2000,9 @@ Patrick Sheehan,5270693,1,6,3,3,Par,E,68,-2
 Patrick Sheehan,5270693,1,7,4,4,Par,E,68,-2
 Patrick Sheehan,5270693,1,8,4,4,Par,E,68,-2
 Patrick Sheehan,5270693,1,9,4,3,Birdie,-1,68,-2
+Patrick Sheehan,5270693,2,1,5,5,Par,E,12,E
+Patrick Sheehan,5270693,2,2,3,3,Par,E,12,E
+Patrick Sheehan,5270693,2,3,4,4,Par,E,12,E
 Robbie Higgins,5277550,1,10,4,6,Double Bogey,+2,73,+3
 Robbie Higgins,5277550,1,11,3,5,Double Bogey,+2,73,+3
 Robbie Higgins,5277550,1,12,4,4,Par,E,73,+3
@@ -1964,6 +2039,7 @@ Bryan Lee,5289813,1,15,4,3,Birdie,-1,67,-3
 Bryan Lee,5289813,1,16,5,4,Birdie,-1,67,-3
 Bryan Lee,5289813,1,17,4,4,Par,E,67,-3
 Bryan Lee,5289813,1,18,4,4,Par,E,67,-3
+Bryan Lee,5289813,2,10,4,4,Par,E,4,E
 Sebastian Moss,5289820,1,1,5,5,Par,E,70,E
 Sebastian Moss,5289820,1,2,3,3,Par,E,70,E
 Sebastian Moss,5289820,1,3,4,4,Par,E,70,E
@@ -2000,6 +2076,8 @@ Frankie Harris,5289828,1,15,3,2,Birdie,-1,76,+6
 Frankie Harris,5289828,1,16,4,3,Birdie,-1,76,+6
 Frankie Harris,5289828,1,17,4,4,Par,E,76,+6
 Frankie Harris,5289828,1,18,4,4,Par,E,76,+6
+Frankie Harris,5289828,2,10,4,4,Par,E,7,E
+Frankie Harris,5289828,2,11,3,3,Par,E,7,E
 Drew Goodman,5291810,1,1,4,4,Par,E,68,-2
 Drew Goodman,5291810,1,2,4,3,Birdie,-1,68,-2
 Drew Goodman,5291810,1,3,3,3,Par,E,68,-2
@@ -2144,6 +2222,8 @@ Charlie Crockett,5317179,1,6,3,3,Par,E,65,-5
 Charlie Crockett,5317179,1,7,4,4,Par,E,65,-5
 Charlie Crockett,5317179,1,8,4,3,Birdie,-1,65,-5
 Charlie Crockett,5317179,1,9,4,3,Birdie,-1,65,-5
+Charlie Crockett,5317179,2,1,5,5,Par,E,7,-1
+Charlie Crockett,5317179,2,2,3,2,Birdie,-1,7,-1
 Jake Peacock,5326067,1,10,4,4,Par,E,68,-2
 Jake Peacock,5326067,1,11,3,2,Birdie,-1,68,-2
 Jake Peacock,5326067,1,12,4,4,Par,E,68,-2
@@ -2162,6 +2242,9 @@ Jake Peacock,5326067,1,6,4,4,Par,E,68,-2
 Jake Peacock,5326067,1,7,4,3,Birdie,-1,68,-2
 Jake Peacock,5326067,1,8,4,4,Par,E,68,-2
 Jake Peacock,5326067,1,9,4,4,Par,E,68,-2
+Jake Peacock,5326067,2,1,4,5,Bogey,+1,12,+1
+Jake Peacock,5326067,2,2,4,4,Par,E,12,+1
+Jake Peacock,5326067,2,3,3,3,Par,E,12,+1
 Quentin Debove,5327842,1,1,5,5,Par,E,70,E
 Quentin Debove,5327842,1,2,3,3,Par,E,70,E
 Quentin Debove,5327842,1,3,4,5,Bogey,+1,70,E
@@ -2216,6 +2299,7 @@ Seungtaek Oh,5350271,1,15,3,4,Bogey,+1,74,+4
 Seungtaek Oh,5350271,1,16,4,3,Birdie,-1,74,+4
 Seungtaek Oh,5350271,1,17,4,4,Par,E,74,+4
 Seungtaek Oh,5350271,1,18,4,6,Double Bogey,+2,74,+4
+Seungtaek Oh,5350271,2,10,4,4,Par,E,4,E
 William Sides,5351630,1,10,4,4,Par,E,67,-3
 William Sides,5351630,1,11,5,5,Par,E,67,-3
 William Sides,5351630,1,12,3,3,Par,E,67,-3
@@ -2270,6 +2354,9 @@ Jase Summy,5362052,1,15,3,5,Double Bogey,+2,70,E
 Jase Summy,5362052,1,16,4,3,Birdie,-1,70,E
 Jase Summy,5362052,1,17,4,4,Par,E,70,E
 Jase Summy,5362052,1,18,4,5,Bogey,+1,70,E
+Jase Summy,5362052,2,10,4,4,Par,E,12,+1
+Jase Summy,5362052,2,11,3,4,Bogey,+1,12,+1
+Jase Summy,5362052,2,12,4,4,Par,E,12,+1
 Ryan Voois,5364557,1,1,4,4,Par,E,68,-2
 Ryan Voois,5364557,1,2,4,4,Par,E,68,-2
 Ryan Voois,5364557,1,3,3,2,Birdie,-1,68,-2
@@ -2342,6 +2429,7 @@ Seonghyeon An,5454888,1,15,4,4,Par,E,69,-1
 Seonghyeon An,5454888,1,16,5,4,Birdie,-1,69,-1
 Seonghyeon An,5454888,1,17,4,5,Bogey,+1,69,-1
 Seonghyeon An,5454888,1,18,4,3,Birdie,-1,69,-1
+Seonghyeon An,5454888,2,10,4,5,Bogey,+1,5,+1
 Ethan Evans,5482070,1,1,5,8,Triple Bogey,+3,78,+8
 Ethan Evans,5482070,1,2,3,3,Par,E,78,+8
 Ethan Evans,5482070,1,3,4,4,Par,E,78,+8
@@ -2396,6 +2484,7 @@ Mesa Falleur,5482072,1,15,4,4,Par,E,71,+1
 Mesa Falleur,5482072,1,16,5,6,Bogey,+1,71,+1
 Mesa Falleur,5482072,1,17,4,5,Bogey,+1,71,+1
 Mesa Falleur,5482072,1,18,4,4,Par,E,71,+1
+Mesa Falleur,5482072,2,10,4,6,Double Bogey,+2,6,+2
 Ian Simon,5482073,1,10,4,3,Birdie,-1,67,-3
 Ian Simon,5482073,1,11,3,3,Par,E,67,-3
 Ian Simon,5482073,1,12,4,4,Par,E,67,-3
@@ -2468,6 +2557,9 @@ Ethan Tseng,5482076,1,15,3,3,Par,E,72,+2
 Ethan Tseng,5482076,1,16,4,4,Par,E,72,+2
 Ethan Tseng,5482076,1,17,4,4,Par,E,72,+2
 Ethan Tseng,5482076,1,18,4,3,Birdie,-1,72,+2
+Ethan Tseng,5482076,2,10,4,4,Par,E,12,+1
+Ethan Tseng,5482076,2,11,3,4,Bogey,+1,12,+1
+Ethan Tseng,5482076,2,12,4,4,Par,E,12,+1
 Paul Chang,5482077,1,10,4,4,Par,E,71,+1
 Paul Chang,5482077,1,11,5,6,Bogey,+1,71,+1
 Paul Chang,5482077,1,12,3,3,Par,E,71,+1
@@ -2558,6 +2650,9 @@ Chan Kim,5724,1,15,3,4,Bogey,+1,66,-4
 Chan Kim,5724,1,16,4,4,Par,E,66,-4
 Chan Kim,5724,1,17,4,3,Birdie,-1,66,-4
 Chan Kim,5724,1,18,4,4,Par,E,66,-4
+Chan Kim,5724,2,10,4,4,Par,E,11,E
+Chan Kim,5724,2,11,3,3,Par,E,11,E
+Chan Kim,5724,2,12,4,4,Par,E,11,E
 Tommy Cocha,5878,1,1,4,4,Par,E,69,-1
 Tommy Cocha,5878,1,2,4,3,Birdie,-1,69,-1
 Tommy Cocha,5878,1,3,3,3,Par,E,69,-1
@@ -2702,6 +2797,9 @@ K.H. Lee,7083,1,6,3,3,Par,E,71,+1
 K.H. Lee,7083,1,7,4,4,Par,E,71,+1
 K.H. Lee,7083,1,8,4,4,Par,E,71,+1
 K.H. Lee,7083,1,9,4,4,Par,E,71,+1
+K.H. Lee,7083,2,1,5,4,Birdie,-1,11,-1
+K.H. Lee,7083,2,2,3,3,Par,E,11,-1
+K.H. Lee,7083,2,3,4,4,Par,E,11,-1
 Jorge Fernández Valdés,7156,1,10,4,4,Par,E,69,-1
 Jorge Fernández Valdés,7156,1,11,5,4,Birdie,-1,69,-1
 Jorge Fernández Valdés,7156,1,12,3,2,Birdie,-1,69,-1
@@ -2774,6 +2872,8 @@ Adam Svensson,9127,1,6,4,4,Par,E,67,-3
 Adam Svensson,9127,1,7,4,4,Par,E,67,-3
 Adam Svensson,9127,1,8,4,4,Par,E,67,-3
 Adam Svensson,9127,1,9,4,3,Birdie,-1,67,-3
+Adam Svensson,9127,2,1,4,4,Par,E,8,E
+Adam Svensson,9127,2,2,4,4,Par,E,8,E
 Justin Lower,9144,1,1,5,5,Par,E,67,-3
 Justin Lower,9144,1,2,3,3,Par,E,67,-3
 Justin Lower,9144,1,3,4,3,Birdie,-1,67,-3
@@ -2792,6 +2892,8 @@ Justin Lower,9144,1,15,4,4,Par,E,67,-3
 Justin Lower,9144,1,16,5,4,Birdie,-1,67,-3
 Justin Lower,9144,1,17,4,4,Par,E,67,-3
 Justin Lower,9144,1,18,4,3,Birdie,-1,67,-3
+Justin Lower,9144,2,10,4,5,Bogey,+1,10,+1
+Justin Lower,9144,2,11,5,5,Par,E,10,+1
 Robby Shelton,9531,1,10,4,5,Bogey,+1,70,E
 Robby Shelton,9531,1,11,3,3,Par,E,70,E
 Robby Shelton,9531,1,12,4,3,Birdie,-1,70,E
