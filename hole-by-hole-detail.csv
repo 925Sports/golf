@@ -1,5 +1,5 @@
 HOLE-BY-HOLE DETAIL,,,,,,,,,
-"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/12/2026, 1:14:23 AM",,,,,,,,,
+"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/12/2026, 1:59:32 AM",,,,,,,,,
 ,,,,,,,,,
 Player,Player ID,Round,Hole,Par,Strokes,Score Type,To Par,Round Score,Round To Par
 Cole Hammer,10047,1,10,4,4,Par,E,67,-3
@@ -1059,7 +1059,7 @@ S.Y. Noh,4267,1,1,5,5,Par,E,70,E
 S.Y. Noh,4267,1,2,3,3,Par,E,70,E
 S.Y. Noh,4267,1,3,4,4,Par,E,70,E
 S.Y. Noh,4267,1,4,4,4,Par,E,70,E
-S.Y. Noh,4267,1,5,3,2,Birdie,+2,70,E
+S.Y. Noh,4267,1,5,3,2,Birdie,-1,70,E
 S.Y. Noh,4267,1,6,4,4,Par,E,70,E
 S.Y. Noh,4267,1,7,4,4,Par,E,70,E
 S.Y. Noh,4267,1,8,4,4,Par,E,70,E
@@ -1072,16 +1072,16 @@ S.Y. Noh,4267,2,5,4,4,Par,E,77,+7
 S.Y. Noh,4267,2,6,3,3,Par,E,77,+7
 S.Y. Noh,4267,2,7,4,4,Par,E,77,+7
 S.Y. Noh,4267,2,8,4,4,Par,E,77,+7
-S.Y. Noh,4267,2,9,4,6,Double Bogey,-3,77,+7
+S.Y. Noh,4267,2,9,4,6,Double Bogey,+2,77,+7
 S.Y. Noh,4267,2,10,4,4,Par,E,77,+7
-S.Y. Noh,4267,2,11,5,7,Double Bogey,-3,77,+7
+S.Y. Noh,4267,2,11,5,7,Double Bogey,+2,77,+7
 S.Y. Noh,4267,2,12,3,3,Par,E,77,+7
 S.Y. Noh,4267,2,13,4,4,Par,E,77,+7
-S.Y. Noh,4267,2,14,4,3,Birdie,+2,77,+7
+S.Y. Noh,4267,2,14,4,3,Birdie,-1,77,+7
 S.Y. Noh,4267,2,15,3,3,Par,E,77,+7
 S.Y. Noh,4267,2,16,4,5,Bogey,+1,77,+7
 S.Y. Noh,4267,2,17,4,4,Par,E,77,+7
-S.Y. Noh,4267,2,18,4,6,Double Bogey,-3,77,+7
+S.Y. Noh,4267,2,18,4,6,Double Bogey,+2,77,+7
 Noah Goodwin,4339409,1,10,4,4,Par,E,65,-5
 Noah Goodwin,4339409,1,11,3,3,Par,E,65,-5
 Noah Goodwin,4339409,1,12,4,4,Par,E,65,-5
@@ -1406,10 +1406,10 @@ Vince Whaley,4408315,2,15,3,3,Par,E,72,+2
 Vince Whaley,4408315,2,16,4,4,Par,E,72,+2
 Vince Whaley,4408315,2,17,4,4,Par,E,72,+2
 Vince Whaley,4408315,2,18,4,5,Bogey,+1,72,+2
-Jeffrey Kang,4408318,1,10,4,5,Bogey,-1,70,E
+Jeffrey Kang,4408318,1,10,4,5,Bogey,+1,70,E
 Jeffrey Kang,4408318,1,11,3,3,Par,E,70,E
 Jeffrey Kang,4408318,1,12,4,4,Par,E,70,E
-Jeffrey Kang,4408318,1,13,4,5,Bogey,-1,70,E
+Jeffrey Kang,4408318,1,13,4,5,Bogey,+1,70,E
 Jeffrey Kang,4408318,1,14,3,2,Birdie,-1,70,E
 Jeffrey Kang,4408318,1,15,4,4,Par,E,70,E
 Jeffrey Kang,4408318,1,16,5,4,Birdie,-1,70,E
@@ -1554,7 +1554,7 @@ Michael Feagles,4426180,1,10,4,4,Par,E,73,+3
 Michael Feagles,4426180,1,11,3,3,Par,E,73,+3
 Michael Feagles,4426180,1,12,4,4,Par,E,73,+3
 Michael Feagles,4426180,1,13,4,4,Par,E,73,+3
-Michael Feagles,4426180,1,14,3,4,Bogey,-1,73,+3
+Michael Feagles,4426180,1,14,3,4,Bogey,+1,73,+3
 Michael Feagles,4426180,1,15,4,4,Par,E,73,+3
 Michael Feagles,4426180,1,16,5,5,Par,E,73,+3
 Michael Feagles,4426180,1,17,4,4,Par,E,73,+3
@@ -2262,7 +2262,7 @@ Chris Korte,4870467,2,7,4,4,Par,E,80,+10
 Chris Korte,4870467,2,8,4,4,Par,E,80,+10
 Chris Korte,4870467,2,9,4,4,Par,E,80,+10
 Chris Korte,4870467,2,10,4,5,Bogey,+1,80,+10
-Chris Korte,4870467,2,11,5,4,Birdie,+2,80,+10
+Chris Korte,4870467,2,11,5,4,Birdie,-1,80,+10
 Chris Korte,4870467,2,12,3,4,Bogey,+1,80,+10
 Chris Korte,4870467,2,13,4,4,Par,E,80,+10
 Chris Korte,4870467,2,14,4,4,Par,E,80,+10
@@ -3530,41 +3530,41 @@ Luke Clanton,5215039,2,15,4,4,Par,E,71,+1
 Luke Clanton,5215039,2,16,5,4,Birdie,-1,71,+1
 Luke Clanton,5215039,2,17,4,5,Bogey,+1,71,+1
 Luke Clanton,5215039,2,18,4,4,Par,E,71,+1
-Wells Williams,5215041,1,10,4,5,Bogey,-1,71,+1
+Wells Williams,5215041,1,10,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,1,11,3,3,Par,E,71,+1
 Wells Williams,5215041,1,12,4,4,Par,E,71,+1
 Wells Williams,5215041,1,13,4,4,Par,E,71,+1
 Wells Williams,5215041,1,14,3,3,Par,E,71,+1
-Wells Williams,5215041,1,15,4,3,Birdie,+2,71,+1
-Wells Williams,5215041,1,16,5,6,Bogey,-1,71,+1
-Wells Williams,5215041,1,17,4,5,Bogey,-1,71,+1
+Wells Williams,5215041,1,15,4,3,Birdie,-1,71,+1
+Wells Williams,5215041,1,16,5,6,Bogey,+1,71,+1
+Wells Williams,5215041,1,17,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,1,18,4,4,Par,E,71,+1
 Wells Williams,5215041,1,1,5,5,Par,E,71,+1
 Wells Williams,5215041,1,2,3,3,Par,E,71,+1
 Wells Williams,5215041,1,3,4,4,Par,E,71,+1
 Wells Williams,5215041,1,4,4,4,Par,E,71,+1
-Wells Williams,5215041,1,5,3,2,Birdie,+2,71,+1
+Wells Williams,5215041,1,5,3,2,Birdie,-1,71,+1
 Wells Williams,5215041,1,6,4,4,Par,E,71,+1
-Wells Williams,5215041,1,7,4,3,Birdie,+2,71,+1
-Wells Williams,5215041,1,8,4,5,Bogey,-1,71,+1
+Wells Williams,5215041,1,7,4,3,Birdie,-1,71,+1
+Wells Williams,5215041,1,8,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,1,9,4,4,Par,E,71,+1
-Wells Williams,5215041,2,1,4,5,Bogey,-1,71,+1
+Wells Williams,5215041,2,1,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,2,2,4,4,Par,E,71,+1
 Wells Williams,5215041,2,3,3,3,Par,E,71,+1
 Wells Williams,5215041,2,4,5,5,Par,E,71,+1
-Wells Williams,5215041,2,5,4,5,Bogey,-1,71,+1
+Wells Williams,5215041,2,5,4,5,Bogey,+1,71,+1
 Wells Williams,5215041,2,6,3,3,Par,E,71,+1
 Wells Williams,5215041,2,7,4,4,Par,E,71,+1
 Wells Williams,5215041,2,8,4,4,Par,E,71,+1
 Wells Williams,5215041,2,9,4,4,Par,E,71,+1
-Wells Williams,5215041,2,10,4,5,Bogey,-1,71,+1
-Wells Williams,5215041,2,11,5,4,Birdie,+2,71,+1
+Wells Williams,5215041,2,10,4,5,Bogey,+1,71,+1
+Wells Williams,5215041,2,11,5,4,Birdie,-1,71,+1
 Wells Williams,5215041,2,12,3,3,Par,E,71,+1
 Wells Williams,5215041,2,13,4,4,Par,E,71,+1
-Wells Williams,5215041,2,14,4,3,Birdie,+2,71,+1
+Wells Williams,5215041,2,14,4,3,Birdie,-1,71,+1
 Wells Williams,5215041,2,15,3,3,Par,E,71,+1
-Wells Williams,5215041,2,16,4,5,Bogey,-1,71,+1
-Wells Williams,5215041,2,17,4,3,Birdie,+2,71,+1
+Wells Williams,5215041,2,16,4,5,Bogey,+1,71,+1
+Wells Williams,5215041,2,17,4,3,Birdie,-1,71,+1
 Wells Williams,5215041,2,18,4,4,Par,E,71,+1
 Jake Holbrook,5216650,1,10,4,5,Bogey,+1,73,+3
 Jake Holbrook,5216650,1,11,3,3,Par,E,73,+3
@@ -3747,33 +3747,33 @@ Thomas Ponder,5234018,2,7,4,3,Birdie,-1,66,-4
 Thomas Ponder,5234018,2,8,4,4,Par,E,66,-4
 Thomas Ponder,5234018,2,9,4,4,Par,E,66,-4
 Owen Stamper,5258822,1,1,4,4,Par,E,72,+2
-Owen Stamper,5258822,1,2,4,3,Birdie,+2,72,+2
+Owen Stamper,5258822,1,2,4,3,Birdie,-1,72,+2
 Owen Stamper,5258822,1,3,3,3,Par,E,72,+2
 Owen Stamper,5258822,1,4,5,5,Par,E,72,+2
-Owen Stamper,5258822,1,5,4,5,Bogey,-1,72,+2
+Owen Stamper,5258822,1,5,4,5,Bogey,+1,72,+2
 Owen Stamper,5258822,1,6,3,3,Par,E,72,+2
 Owen Stamper,5258822,1,7,4,4,Par,E,72,+2
 Owen Stamper,5258822,1,8,4,4,Par,E,72,+2
-Owen Stamper,5258822,1,9,4,6,Double Bogey,-3,72,+2
-Owen Stamper,5258822,1,10,4,5,Bogey,-1,72,+2
+Owen Stamper,5258822,1,9,4,6,Double Bogey,+2,72,+2
+Owen Stamper,5258822,1,10,4,5,Bogey,+1,72,+2
 Owen Stamper,5258822,1,11,5,5,Par,E,72,+2
 Owen Stamper,5258822,1,12,3,3,Par,E,72,+2
-Owen Stamper,5258822,1,13,4,3,Birdie,+2,72,+2
-Owen Stamper,5258822,1,14,4,3,Birdie,+2,72,+2
+Owen Stamper,5258822,1,13,4,3,Birdie,-1,72,+2
+Owen Stamper,5258822,1,14,4,3,Birdie,-1,72,+2
 Owen Stamper,5258822,1,15,3,3,Par,E,72,+2
 Owen Stamper,5258822,1,16,4,4,Par,E,72,+2
 Owen Stamper,5258822,1,17,4,4,Par,E,72,+2
-Owen Stamper,5258822,1,18,4,5,Bogey,-1,72,+2
+Owen Stamper,5258822,1,18,4,5,Bogey,+1,72,+2
 Owen Stamper,5258822,2,10,4,4,Par,E,70,E
 Owen Stamper,5258822,2,11,3,3,Par,E,70,E
-Owen Stamper,5258822,2,12,4,5,Bogey,-1,70,E
+Owen Stamper,5258822,2,12,4,5,Bogey,+1,70,E
 Owen Stamper,5258822,2,13,4,4,Par,E,70,E
 Owen Stamper,5258822,2,14,3,3,Par,E,70,E
 Owen Stamper,5258822,2,15,4,4,Par,E,70,E
-Owen Stamper,5258822,2,16,5,6,Bogey,-1,70,E
+Owen Stamper,5258822,2,16,5,6,Bogey,+1,70,E
 Owen Stamper,5258822,2,17,4,4,Par,E,70,E
-Owen Stamper,5258822,2,18,4,3,Birdie,+2,70,E
-Owen Stamper,5258822,2,1,5,4,Birdie,+2,70,E
+Owen Stamper,5258822,2,18,4,3,Birdie,-1,70,E
+Owen Stamper,5258822,2,1,5,4,Birdie,-1,70,E
 Owen Stamper,5258822,2,2,3,3,Par,E,70,E
 Owen Stamper,5258822,2,3,4,4,Par,E,70,E
 Owen Stamper,5258822,2,4,4,4,Par,E,70,E
@@ -3963,27 +3963,27 @@ Sebastian Moss,5289820,2,7,4,4,Par,E,72,+2
 Sebastian Moss,5289820,2,8,4,4,Par,E,72,+2
 Sebastian Moss,5289820,2,9,4,3,Birdie,-1,72,+2
 Frankie Harris,5289828,1,1,4,4,Par,E,76,+6
-Frankie Harris,5289828,1,2,4,5,Bogey,-1,76,+6
-Frankie Harris,5289828,1,3,3,4,Bogey,-1,76,+6
-Frankie Harris,5289828,1,4,5,6,Bogey,-1,76,+6
+Frankie Harris,5289828,1,2,4,5,Bogey,+1,76,+6
+Frankie Harris,5289828,1,3,3,4,Bogey,+1,76,+6
+Frankie Harris,5289828,1,4,5,6,Bogey,+1,76,+6
 Frankie Harris,5289828,1,5,4,4,Par,E,76,+6
-Frankie Harris,5289828,1,6,3,4,Bogey,-1,76,+6
+Frankie Harris,5289828,1,6,3,4,Bogey,+1,76,+6
 Frankie Harris,5289828,1,7,4,4,Par,E,76,+6
-Frankie Harris,5289828,1,8,4,5,Bogey,-1,76,+6
+Frankie Harris,5289828,1,8,4,5,Bogey,+1,76,+6
 Frankie Harris,5289828,1,9,4,6,Double Bogey,+2,76,+6
-Frankie Harris,5289828,1,10,4,5,Bogey,-1,76,+6
+Frankie Harris,5289828,1,10,4,5,Bogey,+1,76,+6
 Frankie Harris,5289828,1,11,5,5,Par,E,76,+6
 Frankie Harris,5289828,1,12,3,3,Par,E,76,+6
-Frankie Harris,5289828,1,13,4,5,Bogey,-1,76,+6
-Frankie Harris,5289828,1,14,4,3,Birdie,+2,76,+6
-Frankie Harris,5289828,1,15,3,2,Birdie,+2,76,+6
-Frankie Harris,5289828,1,16,4,3,Birdie,+2,76,+6
+Frankie Harris,5289828,1,13,4,5,Bogey,+1,76,+6
+Frankie Harris,5289828,1,14,4,3,Birdie,-1,76,+6
+Frankie Harris,5289828,1,15,3,2,Birdie,-1,76,+6
+Frankie Harris,5289828,1,16,4,3,Birdie,-1,76,+6
 Frankie Harris,5289828,1,17,4,4,Par,E,76,+6
 Frankie Harris,5289828,1,18,4,4,Par,E,76,+6
 Frankie Harris,5289828,2,10,4,4,Par,E,67,-3
 Frankie Harris,5289828,2,11,3,3,Par,E,67,-3
-Frankie Harris,5289828,2,12,4,3,Birdie,+2,67,-3
-Frankie Harris,5289828,2,13,4,5,Bogey,-1,67,-3
+Frankie Harris,5289828,2,12,4,3,Birdie,-1,67,-3
+Frankie Harris,5289828,2,13,4,5,Bogey,+1,67,-3
 Frankie Harris,5289828,2,14,3,3,Par,E,67,-3
 Frankie Harris,5289828,2,15,4,4,Par,E,67,-3
 Frankie Harris,5289828,2,16,5,5,Par,E,67,-3
@@ -3991,13 +3991,13 @@ Frankie Harris,5289828,2,17,4,4,Par,E,67,-3
 Frankie Harris,5289828,2,18,4,4,Par,E,67,-3
 Frankie Harris,5289828,2,1,5,5,Par,E,67,-3
 Frankie Harris,5289828,2,2,3,3,Par,E,67,-3
-Frankie Harris,5289828,2,3,4,3,Birdie,+2,67,-3
+Frankie Harris,5289828,2,3,4,3,Birdie,-1,67,-3
 Frankie Harris,5289828,2,4,4,4,Par,E,67,-3
 Frankie Harris,5289828,2,5,3,3,Par,E,67,-3
 Frankie Harris,5289828,2,6,4,4,Par,E,67,-3
-Frankie Harris,5289828,2,7,4,3,Birdie,+2,67,-3
+Frankie Harris,5289828,2,7,4,3,Birdie,-1,67,-3
 Frankie Harris,5289828,2,8,4,4,Par,E,67,-3
-Frankie Harris,5289828,2,9,4,3,Birdie,+2,67,-3
+Frankie Harris,5289828,2,9,4,3,Birdie,-1,67,-3
 Drew Goodman,5291810,1,1,4,4,Par,E,68,-2
 Drew Goodman,5291810,1,2,4,3,Birdie,-1,68,-2
 Drew Goodman,5291810,1,3,3,3,Par,E,68,-2
