@@ -1,5 +1,5 @@
 TOURNAMENT SCORECARD SUMMARY,,,,,,,,,,,
-"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/12/2026, 3:45:33 PM",,,,,,,,,,,
+"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/12/2026, 3:59:12 PM",,,,,,,,,,,
 ⚠ No scorecard data retrieved. Most players are probably not in this event's field.,,,,,,,,,,,
 Player,Round,Score,To Par,Birdies,Eagles,Bogeys,Doubles+,Front 9,Back 9,Pars,Thru
 Cole Hammer,1,67,-3,4,0,1,0,34,33,13,F
@@ -7,7 +7,7 @@ Cole Hammer,2,71,+1,3,0,2,1,34,37,12,F
 Cole Hammer,3,62,-8,9,0,1,0,32,30,8,F
 Davis Riley,1,67,-3,4,0,1,0,33,34,13,F
 Davis Riley,2,65,-5,8,0,3,0,32,33,7,F
-Davis Riley,3,68,+2,3,0,3,1,37,31,10,17
+Davis Riley,3,72,+2,3,0,3,1,37,35,11,F
 Corey Pereira,1,73,+3,2,0,2,1,36,37,13,F
 Corey Pereira,2,69,-1,4,0,3,0,35,34,11,F
 Corey Pereira,3,68,-2,4,0,2,0,34,34,12,F
@@ -37,7 +37,7 @@ Trevor Cone,2,68,-2,3,0,1,0,34,34,14,F
 Trevor Cone,3,70,E,4,0,4,0,35,35,10,F
 Jimmy Stanger,1,69,-1,4,0,3,0,36,33,11,F
 Jimmy Stanger,2,71,+1,6,0,3,2,33,38,7,F
-Jimmy Stanger,3,61,-5,7,0,2,0,32,29,8,17
+Jimmy Stanger,3,66,-4,6,0,2,0,32,34,10,F
 Will Cannon,1,69,-1,4,0,3,0,36,33,11,F
 Will Cannon,2,72,+2,2,0,2,1,35,37,13,F
 Will Cannon,3,70,E,2,0,2,0,36,34,14,F
@@ -49,7 +49,7 @@ Kyle Westmoreland,2,68,-2,6,0,2,1,33,35,9,F
 Kyle Westmoreland,3,71,+1,2,0,3,0,36,35,13,F
 Drew Nesbitt,1,72,+2,2,0,4,0,36,36,12,F
 Drew Nesbitt,2,68,-2,7,0,5,0,35,33,6,F
-Drew Nesbitt,3,69,+3,2,0,3,1,38,31,11,17
+Drew Nesbitt,3,73,+3,2,0,3,1,38,35,12,F
 Greyson Sigg,1,71,+1,2,0,3,0,35,36,13,F
 Greyson Sigg,2,66,-4,6,0,2,0,31,35,10,F
 Greyson Sigg,3,64,-6,8,0,2,0,31,33,8,F
@@ -61,7 +61,7 @@ Max McGreevy,2,71,+1,1,0,2,0,35,36,15,F
 Max McGreevy,3,70,E,1,0,1,0,34,36,16,F
 Rico Hoey,1,68,-2,4,0,2,0,32,36,12,F
 Rico Hoey,2,65,-5,7,0,2,0,32,33,9,F
-Rico Hoey,3,61,-5,6,0,1,0,32,29,10,17
+Rico Hoey,3,64,-6,7,0,1,0,32,32,10,F
 Hank Lebioda,1,72,+2,3,0,5,0,37,35,10,F
 Hank Lebioda,2,66,-4,5,0,1,0,33,33,12,F
 Hank Lebioda,3,69,-1,2,0,1,0,35,34,15,F
@@ -98,7 +98,7 @@ Alejandro Tosti,2,76,+6,1,0,1,3,38,38,13,F
 Alejandro Tosti,3,69,-1,4,0,1,1,34,35,12,F
 Patrick Fishburn,1,71,+1,3,0,2,1,39,32,12,F
 Patrick Fishburn,2,70,E,4,0,4,0,36,34,10,F
-Patrick Fishburn,3,70,+4,2,0,2,2,35,35,11,17
+Patrick Fishburn,3,74,+4,2,0,2,2,35,39,12,F
 John VanDerLaan,1,68,-2,3,0,1,0,33,35,14,F
 John VanDerLaan,2,68,-2,6,0,4,0,34,34,8,F
 John VanDerLaan,3,70,E,2,0,0,1,33,37,15,F
@@ -143,10 +143,10 @@ Nicolo Galletti,2,66,-4,5,0,1,0,34,32,12,F
 Nicolo Galletti,3,68,-2,3,0,1,0,34,34,14,F
 Jinichiro Kozuma,1,71,+1,2,0,3,0,36,35,13,F
 Jinichiro Kozuma,2,69,-1,6,0,3,1,37,32,8,F
-Jinichiro Kozuma,3,64,-2,3,0,1,0,35,29,13,17
+Jinichiro Kozuma,3,67,-3,4,0,1,0,35,32,13,F
 Chandler Blanchet,1,71,+1,4,0,3,1,37,34,10,F
 Chandler Blanchet,2,69,-1,3,0,2,0,36,33,13,F
-Chandler Blanchet,3,64,-2,4,0,2,0,34,30,11,17
+Chandler Blanchet,3,67,-3,5,0,2,0,34,33,11,F
 Tyson Alexander,1,71,+1,1,0,2,0,35,36,15,F
 Tyson Alexander,2,70,E,2,0,2,0,34,36,14,F
 Tyson Alexander,3,69,-1,3,0,2,0,32,37,13,F
@@ -161,7 +161,7 @@ James Nicholas,2,71,+1,2,0,1,1,35,36,14,F
 James Nicholas,3,71,+1,2,0,3,0,35,36,13,F
 Travis Trace,1,64,-6,7,0,1,0,32,32,10,F
 Travis Trace,2,68,-2,3,0,1,0,33,35,14,F
-Travis Trace,3,64,-2,3,0,1,0,35,29,13,17
+Travis Trace,3,69,-1,3,0,2,0,35,34,13,F
 John Pak,1,64,-6,6,0,0,0,32,32,12,F
 John Pak,2,70,E,3,0,3,0,36,34,12,F
 John Pak,3,67,-3,5,0,2,0,34,33,11,F
@@ -197,7 +197,7 @@ Jay Card III,2,74,+4,3,0,5,1,38,36,9,F
 Jay Card III,3,68,-2,4,0,2,0,33,35,12,F
 Étienne Papineau,1,71,+1,2,0,3,0,36,35,13,F
 Étienne Papineau,2,69,-1,4,0,3,0,34,35,11,F
-Étienne Papineau,3,68,+2,2,0,2,1,34,34,12,17
+Étienne Papineau,3,72,+2,2,0,2,1,34,38,13,F
 Mitchell Meissner,1,70,E,2,0,2,0,37,33,14,F
 Mitchell Meissner,2,71,+1,3,0,4,0,36,35,11,F
 Mitchell Meissner,3,66,-4,6,0,2,0,31,35,10,F
@@ -257,7 +257,7 @@ Gordon Sargent,2,72,+2,2,0,4,0,38,34,12,F
 Gordon Sargent,3,71,+1,3,0,4,0,37,34,11,F
 Ryan Cole,1,69,-1,3,0,2,0,36,33,13,F
 Ryan Cole,2,72,+2,2,0,2,1,36,36,13,F
-Ryan Cole,3,63,-3,4,0,1,0,33,30,12,17
+Ryan Cole,3,67,-3,4,0,1,0,33,34,13,F
 Yusaku Hosono,1,72,+2,2,0,2,1,34,38,13,F
 Yusaku Hosono,2,71,+1,5,0,4,1,33,38,8,F
 Yusaku Hosono,3,66,-4,6,0,2,0,33,33,10,F
@@ -275,7 +275,7 @@ Ford Clegg,2,79,+9,2,0,5,3,41,38,8,F
 Ford Clegg,3,72,+2,4,0,2,2,38,34,10,F
 Mark Goetz,1,78,+8,2,0,7,1,41,37,8,F
 Mark Goetz,2,76,+6,1,0,3,2,39,37,12,F
-Mark Goetz,3,69,+3,1,0,2,1,36,33,13,17
+Mark Goetz,3,73,+3,1,0,2,1,36,37,14,F
 Brandon Berry,1,72,+2,2,0,4,0,37,35,12,F
 Brandon Berry,2,78,+8,1,0,4,2,42,36,11,F
 Brandon Berry,3,68,-2,3,0,1,0,33,35,14,F
@@ -391,10 +391,10 @@ Seonghyeon An,2,71,+1,3,0,4,0,34,37,11,F
 Seonghyeon An,3,72,+2,4,0,2,0,35,37,11,F
 Ethan Evans,1,78,+8,2,0,4,2,43,35,10,F
 Ethan Evans,2,76,+6,3,0,4,2,43,33,9,F
-Ethan Evans,3,67,+1,2,0,1,1,35,32,13,17
+Ethan Evans,3,71,+1,2,0,1,1,35,36,14,F
 William Love,1,69,-1,4,0,3,0,31,38,11,F
 William Love,2,71,+1,1,0,2,0,34,37,15,F
-William Love,3,64,-2,5,0,3,0,32,32,9,17
+William Love,3,68,-2,5,0,3,0,32,36,10,F
 Mesa Falleur,1,71,+1,2,0,3,0,34,37,13,F
 Mesa Falleur,2,73,+3,3,0,4,1,36,37,10,F
 Mesa Falleur,3,72,+2,1,0,1,1,34,38,15,F
@@ -445,7 +445,7 @@ Roger Sloan,2,69,-1,2,0,1,0,34,35,15,F
 Roger Sloan,3,69,-1,4,0,1,1,36,33,12,F
 Sanghee Lee,1,78,+8,1,0,5,2,40,38,10,F
 Sanghee Lee,2,74,+4,1,0,5,0,38,36,12,F
-Sanghee Lee,3,67,+1,2,0,3,0,35,32,12,17
+Sanghee Lee,3,71,+1,2,0,3,0,35,36,13,F
 K.H. Lee,1,71,+1,2,0,3,0,38,33,13,F
 K.H. Lee,2,71,+1,2,0,3,0,34,37,13,F
 K.H. Lee,3,69,-1,2,0,1,0,35,34,15,F
