@@ -1,15 +1,15 @@
 TOURNAMENT SCORECARD SUMMARY,,,,,,,,,,,
-"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/13/2026, 12:59:14 PM",,,,,,,,,,,
+"Event: PGA Tour Q-School presented by Korn Ferry (401909147) | Success: 161 | Failed: 0 | Updated: 12/13/2026, 1:14:24 PM",,,,,,,,,,,
 ⚠ No scorecard data retrieved. Most players are probably not in this event's field.,,,,,,,,,,,
 Player,Round,Score,To Par,Birdies,Eagles,Bogeys,Doubles+,Front 9,Back 9,Pars,Thru
 Cole Hammer,1,67,-3,4,0,1,0,34,33,13,F
 Cole Hammer,2,71,+1,3,0,2,1,34,37,12,F
 Cole Hammer,3,62,-8,9,0,1,0,32,30,8,F
-Cole Hammer,4,60,+3,0,0,3,0,38,22,12,15
+Cole Hammer,4,64,+2,1,0,3,0,38,26,12,16
 Davis Riley,1,67,-3,4,0,1,0,33,34,13,F
 Davis Riley,2,65,-5,8,0,3,0,32,33,7,F
 Davis Riley,3,72,+2,3,0,3,1,37,35,11,F
-Davis Riley,4,65,-1,3,0,2,0,35,30,12,17
+Davis Riley,4,69,-1,3,0,2,0,35,34,13,F
 Corey Pereira,1,73,+3,2,0,2,1,36,37,13,F
 Corey Pereira,2,69,-1,4,0,3,0,35,34,11,F
 Corey Pereira,3,68,-2,4,0,2,0,34,34,12,F
@@ -67,7 +67,7 @@ Drew Nesbitt,4,73,+3,3,0,6,0,39,34,9,F
 Greyson Sigg,1,71,+1,2,0,3,0,35,36,13,F
 Greyson Sigg,2,66,-4,6,0,2,0,31,35,10,F
 Greyson Sigg,3,64,-6,8,0,2,0,31,33,8,F
-Greyson Sigg,4,56,-1,3,1,2,1,36,20,8,15
+Greyson Sigg,4,61,-1,3,1,2,1,36,25,9,16
 Harrison Endycott,1,70,E,4,0,4,0,35,35,10,F
 Harrison Endycott,2,70,E,3,0,3,0,37,33,12,F
 Harrison Endycott,3,69,-1,3,0,2,0,34,35,13,F
@@ -79,7 +79,7 @@ Max McGreevy,4,66,-4,5,0,1,0,35,31,12,F
 Rico Hoey,1,68,-2,4,0,2,0,32,36,12,F
 Rico Hoey,2,65,-5,7,0,2,0,32,33,9,F
 Rico Hoey,3,64,-6,7,0,1,0,32,32,10,F
-Rico Hoey,4,57,E,2,0,2,0,36,21,11,15
+Rico Hoey,4,61,-1,3,0,2,0,36,25,11,16
 Hank Lebioda,1,72,+2,3,0,5,0,37,35,10,F
 Hank Lebioda,2,66,-4,5,0,1,0,33,33,12,F
 Hank Lebioda,3,69,-1,2,0,1,0,35,34,15,F
@@ -95,7 +95,7 @@ Bronson Burgoon,4,68,-2,3,0,1,0,34,34,14,F
 Brice Garnett,1,69,-1,3,0,2,0,37,32,13,F
 Brice Garnett,2,69,-1,4,0,3,0,34,35,11,F
 Brice Garnett,3,73,+3,1,0,2,1,38,35,14,F
-Brice Garnett,4,70,+4,2,0,4,1,36,34,10,17
+Brice Garnett,4,74,+4,2,0,4,1,36,38,11,F
 Chris Kirk,1,74,+4,2,0,6,0,37,37,10,F
 Chris Kirk,2,70,E,3,0,3,0,36,34,12,F
 Rafael Campos,1,70,E,1,0,1,0,34,36,16,F
@@ -105,7 +105,7 @@ Rafael Campos,4,71,+1,3,0,4,0,36,35,11,F
 Kevin Tway,1,71,+1,3,0,4,0,36,35,11,F
 Kevin Tway,2,69,-1,2,1,3,0,35,34,12,F
 Kevin Tway,3,71,+1,1,0,2,0,35,36,15,F
-Kevin Tway,4,69,+3,3,0,4,1,37,32,9,17
+Kevin Tway,4,72,+2,4,0,4,1,37,35,9,F
 Patton Kizzire,1,67,-3,3,0,0,0,32,35,15,F
 Patton Kizzire,2,74,+4,2,0,3,1,38,36,12,F
 Patton Kizzire,3,70,E,4,0,2,1,36,34,11,F
@@ -119,7 +119,7 @@ S.Y. Noh,2,77,+7,1,0,2,3,38,39,12,F
 Noah Goodwin,1,65,-5,8,0,1,1,32,33,8,F
 Noah Goodwin,2,70,E,5,0,3,1,33,37,9,F
 Noah Goodwin,3,68,-2,4,0,0,1,34,34,13,F
-Noah Goodwin,4,65,-1,5,0,2,1,37,28,9,17
+Noah Goodwin,4,69,-1,5,0,2,1,37,32,10,F
 Alejandro Tosti,1,71,+1,1,0,2,0,36,35,15,F
 Alejandro Tosti,2,76,+6,1,0,1,3,38,38,13,F
 Alejandro Tosti,3,69,-1,4,0,1,1,34,35,12,F
@@ -210,7 +210,7 @@ James Nicholas,4,72,+2,3,0,1,2,35,37,12,F
 Travis Trace,1,64,-6,7,0,1,0,32,32,10,F
 Travis Trace,2,68,-2,3,0,1,0,33,35,14,F
 Travis Trace,3,69,-1,3,0,2,0,35,34,13,F
-Travis Trace,4,67,+5,2,0,4,1,38,29,9,16
+Travis Trace,4,72,+6,2,0,5,1,38,34,9,17
 John Pak,1,64,-6,6,0,0,0,32,32,12,F
 John Pak,2,70,E,3,0,3,0,36,34,12,F
 John Pak,3,67,-3,5,0,2,0,34,33,11,F
@@ -250,7 +250,7 @@ Chris Korte,4,69,-1,4,1,1,2,38,31,10,F
 Brandon Hoelzer,1,69,-1,1,0,0,0,35,34,17,F
 Brandon Hoelzer,2,68,-2,4,0,2,0,35,33,12,F
 Brandon Hoelzer,3,66,-4,4,0,0,0,32,34,14,F
-Brandon Hoelzer,4,60,-2,3,0,1,0,34,26,12,16
+Brandon Hoelzer,4,65,-1,3,0,2,0,34,31,12,17
 Jay Card III,1,71,+1,2,1,3,1,36,35,11,F
 Jay Card III,2,74,+4,3,0,5,1,38,36,9,F
 Jay Card III,3,68,-2,4,0,2,0,33,35,12,F
@@ -326,7 +326,7 @@ Joey Vrzich,4,71,+1,4,0,3,1,36,35,10,F
 Ben Carr,1,70,E,1,0,1,0,35,35,16,F
 Ben Carr,2,69,-1,3,0,0,1,34,35,14,F
 Ben Carr,3,78,+8,1,0,3,2,35,43,12,F
-Ben Carr,4,60,-2,3,0,1,0,33,27,12,16
+Ben Carr,4,64,-2,3,0,1,0,33,31,13,17
 Nick Gabrelcik,1,68,-2,2,0,0,0,34,34,16,F
 Nick Gabrelcik,2,73,+3,2,0,5,0,36,37,11,F
 Nick Gabrelcik,3,67,-3,5,0,2,0,33,34,11,F
@@ -407,7 +407,7 @@ Jack Lundin,4,70,E,5,0,3,1,36,34,9,F
 Thomas Ponder,1,68,-2,2,0,0,0,34,34,16,F
 Thomas Ponder,2,66,-4,6,0,2,0,34,32,10,F
 Thomas Ponder,3,68,-2,3,0,1,0,33,35,14,F
-Thomas Ponder,4,58,-4,5,0,1,0,33,25,10,16
+Thomas Ponder,4,63,-3,5,0,2,0,33,30,10,17
 Owen Stamper,1,72,+2,3,0,3,1,37,35,11,F
 Owen Stamper,2,70,E,2,0,2,0,36,34,14,F
 Owen Stamper,3,70,E,4,0,4,0,35,35,10,F
@@ -467,7 +467,7 @@ Brett Roberts,4,70,E,1,0,1,0,35,35,16,F
 Charlie Crockett,1,65,-5,6,0,1,0,32,33,11,F
 Charlie Crockett,2,73,+3,2,0,3,1,34,39,12,F
 Charlie Crockett,3,79,+9,0,0,5,2,37,42,11,F
-Charlie Crockett,4,56,-6,7,0,1,0,33,23,8,16
+Charlie Crockett,4,60,-6,7,0,1,0,33,27,9,17
 Jake Peacock,1,68,-2,3,0,1,0,35,33,14,F
 Jake Peacock,2,74,+4,1,0,3,1,39,35,13,F
 Jake Peacock,3,72,+2,3,0,5,0,36,36,10,F
@@ -491,7 +491,7 @@ William Sides,4,71,+1,3,0,4,0,37,34,11,F
 Luke Potter,1,65,-5,8,0,1,1,33,32,8,F
 Luke Potter,2,69,-1,1,0,0,0,34,35,17,F
 Luke Potter,3,69,-1,4,0,3,0,34,35,11,F
-Luke Potter,4,63,-3,4,0,1,0,31,32,12,17
+Luke Potter,4,68,-2,4,0,2,0,31,37,12,F
 Jase Summy,1,70,E,3,0,1,1,34,36,13,F
 Jase Summy,2,69,-1,2,0,1,0,36,33,15,F
 Jase Summy,3,71,+1,1,0,2,0,34,37,15,F
@@ -499,7 +499,7 @@ Jase Summy,4,71,+1,3,0,2,1,35,36,12,F
 Ryan Voois,1,68,-2,4,0,2,0,32,36,12,F
 Ryan Voois,2,69,-1,2,0,1,0,33,36,15,F
 Ryan Voois,3,67,-3,5,0,2,0,32,35,11,F
-Ryan Voois,4,67,+1,3,0,4,0,37,30,10,17
+Ryan Voois,4,72,+2,3,0,5,0,37,35,10,F
 Justin Biwer,1,67,-3,4,0,1,0,34,33,13,F
 Justin Biwer,2,68,-2,4,0,2,0,35,33,12,F
 Justin Biwer,3,72,+2,3,0,5,0,35,37,10,F
@@ -543,7 +543,7 @@ Ethan Tseng,4,70,E,3,0,3,0,34,36,12,F
 Paul Chang,1,71,+1,4,0,3,1,35,36,10,F
 Paul Chang,2,66,-4,6,0,2,0,32,34,10,F
 Paul Chang,3,74,+4,3,0,3,2,38,36,10,F
-Paul Chang,4,70,+4,0,0,2,1,38,32,14,17
+Paul Chang,4,74,+4,0,0,2,1,38,36,15,F
 Adam Hadwin,1,71,+1,2,0,3,0,34,37,13,F
 Adam Hadwin,2,69,-1,3,0,2,0,36,33,13,F
 Adam Hadwin,3,70,E,3,0,3,0,35,35,12,F
@@ -614,7 +614,7 @@ Justin Lower,4,67,-3,4,0,1,0,31,36,13,F
 Robby Shelton,1,70,E,5,0,5,0,37,33,8,F
 Robby Shelton,2,70,E,3,0,3,0,34,36,12,F
 Robby Shelton,3,74,+4,1,0,5,0,35,39,12,F
-Robby Shelton,4,61,-1,2,0,1,0,36,25,13,16
+Robby Shelton,4,65,-1,2,0,1,0,36,29,14,17
 Tyler Duncan,1,71,+1,2,0,3,0,34,37,13,F
 Tyler Duncan,2,71,+1,2,0,3,0,37,34,13,F
 Tyler Duncan,3,73,+3,2,0,5,0,36,37,11,F
