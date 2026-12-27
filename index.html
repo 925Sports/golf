@@ -5218,8 +5218,9 @@
                         row.PLAYER &&
                         !row.PLAYER.toLowerCase().includes('test') &&
                         !row.PLAYER.includes('#REF!') &&
-                        row.SALARY &&
-                        parseFloat(row.SALARY.replace(/[\$,]/g, '')) > 0
+                        // Salary is blank for events without a DraftKings slate (e.g. Q-School);
+                        // keep those golfers instead of dropping the whole leaderboard.
+                        (!row.SALARY || parseFloat(String(row.SALARY).replace(/[\$,]/g, '')) > 0)
                     );
                     if (rawData.length > 0) {
                         allColumns = results.meta.fields;

@@ -21,31 +21,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download all CSVs
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build CSVs from Data Golf + ESPN (no Google Sheets)
+        env:
+          # Optional. When set, Data Golf is queried directly (freshest).
+          # When unset, the dg_*.csv copies that 925Sports/pga-tour-data syncs
+          # to raw.githubusercontent.com are used instead.
+          DATAGOLF_API_KEY: ${{ secrets.DATAGOLF_API_KEY }}
         run: |
           set -euo pipefail
-          echo "=== hole-by-hole-detail.csv ==="
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=632014704&single=true&output=csv" \
-            hole-by-hole-detail.csv "HOLE-BY-HOLE"
-          echo "=== tournament-scorecard.csv ==="
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=1837203257&single=true&output=csv" \
-            tournament-scorecard.csv "TOURNAMENT SCORECARD"
-          echo "=== holes.csv ==="
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=0&single=true&output=csv" \
-            holes.csv "Event Name"
-          echo "=== live-leaderboard.csv ==="
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=686766006&single=true&output=csv" \
-            live-leaderboard.csv "Player Name"
-          echo "=== cheat-sheet-sportsbooks.csv ==="
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaE2ATXG7IcOEtFQN0oSydGAe2okpyuZ6dTfV_vfbolt2V7CSZzX4FDFnSemJhxcceG8idxPz8v2y5/pub?gid=1650347945&single=true&output=csv" \
-            cheat-sheet-sportsbooks.csv "PLAYER"
-
-          echo "=== File sizes ==="
+          python scripts/build_live_feeds.py --only hole-by-hole-detail.csv,tournament-scorecard.csv,holes.csv,live-leaderboard.csv,cheat-sheet-sportsbooks.csv
           ls -lh hole-by-hole-detail.csv tournament-scorecard.csv holes.csv live-leaderboard.csv cheat-sheet-sportsbooks.csv
 
       - name: Commit and push if changed
@@ -58,5 +47,5 @@ jobs:
             echo "No changes - CSVs are already up to date"
             exit 0
           fi
-          git commit -m "Auto-update golf data CSVs from Google Sheets"
+          git commit -m "Auto-update golf data CSVs from Data Golf + ESPN"
           bash scripts/safe_push.sh hole-by-hole-detail.csv tournament-scorecard.csv holes.csv live-leaderboard.csv cheat-sheet-sportsbooks.csv

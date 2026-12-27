@@ -1,4 +1,4 @@
-name: Update PGA Slates CSV from Google Sheet
+name: Update PGA Slates CSV
 
 on:
   schedule:
@@ -15,19 +15,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-csv:
+  update-csvs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download latest CSV from Google Sheet
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build CSVs from Data Golf + ESPN (no Google Sheets)
+        env:
+          # Optional. When set, Data Golf is queried directly (freshest).
+          # When unset, the dg_*.csv copies that 925Sports/pga-tour-data syncs
+          # to raw.githubusercontent.com are used instead.
+          DATAGOLF_API_KEY: ${{ secrets.DATAGOLF_API_KEY }}
         run: |
           set -euo pipefail
-          echo "Downloading Fantasy Points sheet as CSV..."
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vTYFnwmt5yHygXP28HHRrg47ARQgV0IKm3wnaxoIz8MnGJH_mcIj6HUY96tbl1j7vD2r8JRDgR1wVxD/pub?gid=654148847&single=true&output=csv" \
-            pga-slates-data.csv "Player Name"
+          python scripts/build_live_feeds.py --only pga-slates-data.csv
+          ls -lh pga-slates-data.csv
 
       - name: Commit and push if changed
         run: |
@@ -39,5 +47,5 @@ jobs:
             echo "No changes - CSVs are already up to date"
             exit 0
           fi
-          git commit -m "Auto-update pga-slates-data.csv from Google Sheet (Fantasy Points tab)"
+          git commit -m "Auto-update pga-slates-data.csv from pga-tour-data fantasy points"
           bash scripts/safe_push.sh pga-slates-data.csv

@@ -1,8 +1,10 @@
 name: Update Matchup Bets CSV
+
 on:
   schedule:
     - cron: '*/15 * * * *'
   workflow_dispatch:
+
 permissions:
   contents: write
 
@@ -13,18 +15,27 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  update-csv:
+  update-csvs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-      - name: Download latest CSV from Google Sheet
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build CSVs from Data Golf + ESPN (no Google Sheets)
+        env:
+          # Optional. When set, Data Golf is queried directly (freshest).
+          # When unset, the dg_*.csv copies that 925Sports/pga-tour-data syncs
+          # to raw.githubusercontent.com are used instead.
+          DATAGOLF_API_KEY: ${{ secrets.DATAGOLF_API_KEY }}
         run: |
           set -euo pipefail
-          echo "Downloading Matchup Bets sheet as CSV..."
-          bash scripts/download_csv.sh \
-            "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaE2ATXG7IcOEtFQN0oSydGAe2okpyuZ6dTfV_vfbolt2V7CSZzX4FDFnSemJhxcceG8idxPz8v2y5/pub?gid=857449328&single=true&output=csv" \
-            matchup-bets.csv "PLAYER 1"
+          python scripts/build_live_feeds.py --only matchup-bets.csv
+          ls -lh matchup-bets.csv
 
       - name: Commit and push if changed
         run: |
@@ -36,5 +47,5 @@ jobs:
             echo "No changes - CSVs are already up to date"
             exit 0
           fi
-          git commit -m "Auto-update matchup-bets.csv from Google Sheet"
+          git commit -m "Auto-update matchup-bets.csv from Data Golf"
           bash scripts/safe_push.sh matchup-bets.csv
