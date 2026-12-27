@@ -8,6 +8,12 @@ on:
 permissions:
   contents: write
 
+# All golf workflows push to main; run them one at a time so they can't race
+# each other. A run already in progress finishes; newer runs wait.
+concurrency:
+  group: golf-main
+  cancel-in-progress: false
+
 jobs:
   update-csvs:
     runs-on: ubuntu-latest
@@ -17,50 +23,40 @@ jobs:
 
       - name: Download all CSVs
         run: |
-          echo "=== Downloading hole-by-hole-detail.csv ==="
-          curl -L -o hole-by-hole-detail.csv \
+          set -euo pipefail
+          echo "=== hole-by-hole-detail.csv ==="
+          bash scripts/download_csv.sh \
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=632014704&single=true&output=csv" \
-            -H "Cache-Control: no-cache, no-store, must-revalidate" \
-            -H "Pragma: no-cache"
-
-          echo "=== Downloading tournament-scorecard.csv ==="
-          curl -L -o tournament-scorecard.csv \
+            hole-by-hole-detail.csv "HOLE-BY-HOLE"
+          echo "=== tournament-scorecard.csv ==="
+          bash scripts/download_csv.sh \
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=1837203257&single=true&output=csv" \
-            -H "Cache-Control: no-cache, no-store, must-revalidate" \
-            -H "Pragma: no-cache"
-
-          echo "=== Downloading holes.csv ==="
-          curl -L -o holes.csv \
+            tournament-scorecard.csv "TOURNAMENT SCORECARD"
+          echo "=== holes.csv ==="
+          bash scripts/download_csv.sh \
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=0&single=true&output=csv" \
-            -H "Cache-Control: no-cache, no-store, must-revalidate" \
-            -H "Pragma: no-cache"
-
-          echo "=== Downloading live-leaderboard.csv ==="
-          curl -L -o live-leaderboard.csv \
+            holes.csv "Event Name"
+          echo "=== live-leaderboard.csv ==="
+          bash scripts/download_csv.sh \
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vTAvsaoeBBocLCwCz8bqHJnTOgXd55ObC2lCnbu-hikUp_OHGCrOyTNLZlzxQWdhJl5x__28UAUDCdq/pub?gid=686766006&single=true&output=csv" \
-            -H "Cache-Control: no-cache, no-store, must-revalidate" \
-            -H "Pragma: no-cache"
-
-          echo "=== Downloading cheat-sheet-sportsbooks.csv ==="
-          curl -L -o cheat-sheet-sportsbooks.csv \
+            live-leaderboard.csv "Player Name"
+          echo "=== cheat-sheet-sportsbooks.csv ==="
+          bash scripts/download_csv.sh \
             "https://docs.google.com/spreadsheets/d/e/2PACX-1vRaE2ATXG7IcOEtFQN0oSydGAe2okpyuZ6dTfV_vfbolt2V7CSZzX4FDFnSemJhxcceG8idxPz8v2y5/pub?gid=1650347945&single=true&output=csv" \
-            -H "Cache-Control: no-cache, no-store, must-revalidate" \
-            -H "Pragma: no-cache"
+            cheat-sheet-sportsbooks.csv "PLAYER"
 
-          echo ""
           echo "=== File sizes ==="
           ls -lh hole-by-hole-detail.csv tournament-scorecard.csv holes.csv live-leaderboard.csv cheat-sheet-sportsbooks.csv
 
       - name: Commit and push if changed
         run: |
-          git config --global user.name "GitHub Action Bot"
-          git config --global user.email "actions@github.com"
-
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add hole-by-hole-detail.csv tournament-scorecard.csv holes.csv live-leaderboard.csv cheat-sheet-sportsbooks.csv
-
-          if git commit -m "Auto-update golf data CSVs from Google Sheets"; then
-            echo "✅ Changes committed — pushing to repo"
-            git push
-          else
-            echo "ℹ️ No changes detected — all CSVs are already up to date"
+          if git diff --staged --quiet; then
+            echo "No changes - CSVs are already up to date"
+            exit 0
           fi
+          git commit -m "Auto-update golf data CSVs from Google Sheets"
+          bash scripts/safe_push.sh hole-by-hole-detail.csv tournament-scorecard.csv holes.csv live-leaderboard.csv cheat-sheet-sportsbooks.csv
