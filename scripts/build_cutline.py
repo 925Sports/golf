@@ -366,6 +366,8 @@ def normalise_players(rows: List[Dict[str, str]]) -> Tuple[List[Dict[str, Any]],
             "round": p_round,
             "inactive": is_inactive(pos),
             "feed": {m: prob(r.get(m)) for m in MARKETS},
+            "r1": fnum(r.get("R1")),
+            "r2": fnum(r.get("R2")),
         })
     if not meta.get("current_round") and players:
         meta["current_round"] = max((p["round"] or 1) for p in players)
@@ -437,6 +439,27 @@ def project_cut(players: List[Dict[str, Any]], rule: Dict[str, Any], current_rou
             info["inside_count"] = len(made)
             info["outside_count"] = len(r2_scores) - len(made)
     return info
+
+
+def scores_after_36(players: List[Dict[str, Any]], current_round: int) -> Dict[str, float]:
+    """36-hole totals to par from the round 1 + round 2 stroke scores, when the feed has them.
+    Course par is inferred from players who have completed exactly 36 holes (their current
+    score is the 36-hole total to par)."""
+    if current_round < 3:
+        return {}
+    pars: List[int] = []
+    for p in players:
+        if p["inactive"] or p.get("r1") is None or p.get("r2") is None or p["score"] is None:
+            continue
+        if holes_done(p["round"], p["thru"], current_round) == 36:
+            par2 = (p["r1"] + p["r2"] - p["score"]) / 2.0
+            if abs(par2 - round(par2)) < 1e-6 and 60 <= par2 <= 80:
+                pars.append(int(round(par2)))
+    if not pars:
+        return {}
+    par = max(set(pars), key=pars.count)
+    return {p["id"]: p["r1"] + p["r2"] - 2 * par for p in players
+            if not p["inactive"] and p.get("r1") is not None and p.get("r2") is not None}
 
 
 def bubble_side(score: Optional[float], line: Optional[float], width: int = 2) -> Optional[str]:
@@ -690,13 +713,20 @@ def build_payload(tables: Dict[str, List[Dict[str, str]]], history: List[Dict[st
     rule = cut_rule_for(event, override)
     hist_event = [h for h in history if h.get("event") == event]
     r2_scores: Dict[str, float] = {}
-    if current_round >= 3:
+    exact36 = scores_after_36(players, current_round) if current_round >= 3 else {}
+    if current_round >= 3 and len(exact36) >= 0.8 * max(1, len([p for p in players if not p["inactive"]])):
+        # Exact 36-hole totals from the round scores beat any saved snapshot, which may
+        # have been taken before everyone finished Round 2.
+        r2_scores = exact36
+    elif current_round >= 3:
         r2_snaps = [h for h in hist_event if h.get("round") == 2]
         if r2_snaps:
             for pid, vals in r2_snaps[-1]["players"].items():
                 if len(vals) > 5 and vals[5] is not None:
                     r2_scores[pid] = vals[5]
     cut = project_cut(players, rule, current_round, r2_scores)
+    if cut.get("line_basis") == "round2_snapshot" and r2_scores is exact36:
+        cut["line_basis"] = "round_scores"
     line = cut.get("line")
 
     model = simulate(players, rule, current_round, cut, seed=925 + current_round)
@@ -738,8 +768,8 @@ def build_payload(tables: Dict[str, List[Dict[str, str]]], history: List[Dict[st
             psrc["make_cut"] = "settled"
         hd = holes_done(p["round"], p["thru"], current_round)
         side = None
+        ref_score = p["score"]
         if cut.get("has_cut") and not p["inactive"]:
-            ref_score = p["score"]
             if cut.get("status") == "official" and current_round >= 3:
                 ref_score = r2_scores.get(p["id"])
             side = bubble_side(ref_score, line)
@@ -777,6 +807,8 @@ def build_payload(tables: Dict[str, List[Dict[str, str]]], history: List[Dict[st
             "inactive": p["inactive"],
             "cut_pos": cut_pos,
             "bubble": side,
+            "cut_score": ref_score if (cut.get("status") == "official" and current_round >= 3) else None,
+            "cut_score_label": to_par_label(ref_score) if (cut.get("status") == "official" and current_round >= 3 and ref_score is not None) else None,
             "strokes_to_line": (None if (line is None or p["score"] is None or p["inactive"]) else p["score"] - line),
             "win": pct1(probs["win"]),
             "top_5": pct1(probs["top_5"]),
@@ -835,11 +867,25 @@ def build_payload(tables: Dict[str, List[Dict[str, str]]], history: List[Dict[st
             movers = alt
 
     # Bubble lists
-    bubble_in = sorted([p for p in out_players if p["bubble"] == "inside"], key=lambda p: (p["score"], p["name"]))
-    bubble_out = sorted([p for p in out_players if p["bubble"] == "outside"], key=lambda p: (p["score"], p["name"]))
+    weekend = cut.get("status") == "official" and current_round >= 3
+
+    def on_side(p, side):
+        # Once the cut is official, the bubble lists follow the official result, so a
+        # stale 36-hole estimate can never put a player on the wrong side.
+        return p["bubble"] == side and (not weekend or p["cut_pos"] == side)
+
+    def bkey(p):
+        ref = p["cut_score"] if weekend and p["cut_score"] is not None else p["score"]
+        return (ref if ref is not None else 99, p["name"])
+
+    bubble_in = sorted([p for p in out_players if on_side(p, "inside")], key=bkey)
+    bubble_out = sorted([p for p in out_players if on_side(p, "outside")], key=bkey)
 
     def slim(p):
-        return {k: p[k] for k in ("id", "name", "pos", "score_label", "thru", "holes_left_cut", "make_cut", "cut_pos")}
+        d = {k: p[k] for k in ("id", "name", "pos", "score_label", "thru", "holes_left_cut", "make_cut", "cut_pos")}
+        if weekend:
+            d["cut_score_label"] = p["cut_score_label"]
+        return d
 
     def pos_key(p):
         m = re.match(r"T?(\d+)", p["pos"] or "")
