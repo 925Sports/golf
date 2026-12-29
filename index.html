@@ -3162,6 +3162,175 @@
                 max-height: 94vh;
             }
         }
+
+        /* ===== Cut Line & Live Odds panel ===== */
+        .cl-panel {
+            --cl-teal: #237374;
+            --cl-aqua: #47C6C8;
+            --cl-green: #00D2AA;
+            --cl-deep: #174D4D;
+            --cl-up: #0E8F6E;
+            --cl-down: #C2413B;
+            --cl-surface: var(--card-bg);
+            --cl-soft: #F3F7F7;
+            --cl-line: rgba(23, 77, 77, 0.14);
+            --cl-muted: #5b6b6b;
+            width: 95%;
+            max-width: 1200px;
+            margin: 0.75rem auto 1.5rem;
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+        }
+        body[data-theme="dark"] .cl-panel {
+            --cl-soft: #16202f;
+            --cl-line: rgba(71, 198, 200, 0.22);
+            --cl-muted: #9fb0b0;
+            --cl-up: #00D2AA;
+            --cl-down: #F28B82;
+        }
+        .cl-card {
+            background: var(--cl-surface);
+            border: 1px solid var(--cl-line);
+            border-radius: 14px;
+            box-shadow: var(--shadow);
+            padding: 1rem 1.1rem;
+        }
+        .cl-hero {
+            background: linear-gradient(135deg, #0C2627 0%, #174D4D 55%, #237374 100%);
+            color: #F6F4EE;
+            border: none;
+            display: grid;
+            grid-template-columns: 1.3fr 1fr;
+            gap: 1rem;
+            align-items: center;
+        }
+        .cl-kicker {
+            font-size: 0.7rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #47C6C8;
+            font-weight: 600;
+        }
+        .cl-hero h3 { margin: 0.2rem 0 0.15rem; font-size: 1.35rem; font-weight: 600; color: #fff; }
+        .cl-hero .cl-sub { font-size: 0.82rem; color: rgba(246, 244, 238, 0.78); }
+        .cl-line-box { text-align: right; }
+        .cl-line-label { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #47C6C8; font-weight: 600; }
+        .cl-line-value { font-size: 3rem; font-weight: 700; line-height: 1; margin: 0.15rem 0; color: #fff; font-variant-numeric: tabular-nums; }
+        .cl-line-rule { font-size: 0.8rem; color: rgba(246, 244, 238, 0.85); }
+        .cl-stats { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.7rem; }
+        .cl-stat {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(71, 198, 200, 0.35);
+            border-radius: 999px;
+            padding: 0.22rem 0.65rem;
+            font-size: 0.76rem;
+            color: #F6F4EE;
+        }
+        .cl-stat b { color: #fff; font-weight: 600; }
+        .cl-section-title {
+            display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap;
+            margin: 0 0 0.6rem;
+        }
+        .cl-section-title h4 { margin: 0; font-size: 1rem; font-weight: 600; color: var(--cl-deep); }
+        body[data-theme="dark"] .cl-section-title h4 { color: #47C6C8; }
+        .cl-section-title span { font-size: 0.76rem; color: var(--cl-muted); }
+        .cl-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.85rem; }
+        .cl-bubble-col h5 { margin: 0 0 0.4rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+        .cl-bubble-col.in h5 { color: var(--cl-up); }
+        .cl-bubble-col.out h5 { color: var(--cl-down); }
+        .cl-mini { width: 100%; border-collapse: collapse; font-size: 0.8rem; }
+        .cl-mini th { text-align: left; font-weight: 500; color: var(--cl-muted); font-size: 0.7rem; padding: 0.25rem 0.35rem; border-bottom: 1px solid var(--cl-line); }
+        .cl-mini td { padding: 0.32rem 0.35rem; border-bottom: 1px solid var(--cl-line); white-space: nowrap; }
+        .cl-mini td.num, .cl-mini th.num { text-align: right; font-variant-numeric: tabular-nums; }
+        .cl-mini tr:last-child td { border-bottom: none; }
+        .cl-movers { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+        .cl-mover {
+            display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+            padding: 0.45rem 0.6rem; border-radius: 10px; background: var(--cl-soft);
+            border-left: 3px solid var(--cl-aqua); font-size: 0.82rem;
+        }
+        .cl-mover.up { border-left-color: var(--cl-green); }
+        .cl-mover.down { border-left-color: var(--cl-down); }
+        .cl-mover .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .cl-mover .meta { font-size: 0.72rem; color: var(--cl-muted); }
+        .cl-mover .chg { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+        .cl-mover.up .chg { color: var(--cl-up); }
+        .cl-mover.down .chg { color: var(--cl-down); }
+        .cl-mover-list { display: flex; flex-direction: column; gap: 0.35rem; }
+        .cl-mover-head { font-size: 0.74rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.35rem; }
+        .cl-mover-head.up { color: var(--cl-up); }
+        .cl-mover-head.down { color: var(--cl-down); }
+        .cl-strip { display: flex; gap: 0.45rem; overflow-x: auto; padding-bottom: 0.2rem; -webkit-overflow-scrolling: touch; }
+        .cl-chip {
+            flex: 0 0 auto; display: flex; flex-direction: column; gap: 0.1rem;
+            border: 1px solid var(--cl-line); border-radius: 10px; padding: 0.4rem 0.6rem; background: var(--cl-soft);
+            font-size: 0.78rem; min-width: 128px;
+        }
+        .cl-chip .nm { font-weight: 600; white-space: nowrap; }
+        .cl-controls { display: flex; gap: 0.4rem; flex-wrap: wrap; align-items: center; }
+        .cl-toggle { display: inline-flex; border: 1px solid var(--cl-line); border-radius: 999px; overflow: hidden; }
+        .cl-toggle button {
+            border: none; background: transparent; color: var(--text-color); font: inherit; font-size: 0.74rem;
+            padding: 0.28rem 0.7rem; cursor: pointer;
+        }
+        .cl-toggle button.active { background: var(--cl-teal); color: #fff; }
+        .cl-search {
+            border: 1px solid var(--cl-line); border-radius: 8px; padding: 0.3rem 0.55rem; font: inherit; font-size: 0.78rem;
+            background: var(--input-bg); color: var(--text-color); min-width: 150px;
+        }
+        .cl-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        table.cl-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+        table.cl-table th {
+            position: sticky; top: 0; background: var(--cl-soft); color: var(--cl-deep); font-weight: 600;
+            font-size: 0.72rem; text-align: right; padding: 0.45rem 0.4rem; border-bottom: 2px solid var(--cl-teal); white-space: nowrap;
+            cursor: pointer;
+        }
+        body[data-theme="dark"] table.cl-table th { color: #47C6C8; }
+        table.cl-table th.l, table.cl-table td.l { text-align: left; }
+        table.cl-table td { padding: 0.4rem 0.4rem; text-align: right; border-bottom: 1px solid var(--cl-line); white-space: nowrap; font-variant-numeric: tabular-nums; }
+        table.cl-table tbody tr:hover { background: var(--cl-soft); }
+        table.cl-table tr.cl-cut-row td { border-top: 2px dashed #C5A059; border-bottom: 2px dashed #C5A059; background: rgba(197, 160, 89, 0.10); }
+        .cl-cut-tag { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8a6a2b; }
+        body[data-theme="dark"] .cl-cut-tag { color: #E2C98A; }
+        .cl-prob { display: inline-flex; flex-direction: column; align-items: flex-end; line-height: 1.15; }
+        .cl-mv { font-size: 0.66rem; font-weight: 600; }
+        .cl-mv.up { color: var(--cl-up); }
+        .cl-mv.down { color: var(--cl-down); }
+        .cl-mv.flat { color: var(--cl-muted); font-weight: 500; }
+        .cl-badge { display: inline-block; font-size: 0.66rem; font-weight: 600; border-radius: 999px; padding: 0.08rem 0.42rem; }
+        .cl-badge.inside { background: rgba(0, 210, 170, 0.16); color: var(--cl-up); }
+        .cl-badge.outside { background: rgba(194, 65, 59, 0.14); color: var(--cl-down); }
+        .cl-badge.safe { background: rgba(35, 115, 116, 0.12); color: var(--cl-teal); }
+        .cl-badge.danger { background: rgba(91, 107, 107, 0.12); color: var(--cl-muted); }
+        .cl-name { font-weight: 600; }
+        .cl-empty { text-align: center; padding: 2.4rem 1.2rem; }
+        .cl-empty .cl-empty-icon {
+            width: 58px; height: 58px; margin: 0 auto 0.8rem; border-radius: 50%;
+            background: linear-gradient(135deg, #237374, #00D2AA); display: flex; align-items: center; justify-content: center;
+            color: #fff; font-size: 1.6rem;
+        }
+        .cl-empty h3 { margin: 0 0 0.35rem; font-size: 1.2rem; color: var(--cl-deep); }
+        body[data-theme="dark"] .cl-empty h3 { color: #47C6C8; }
+        .cl-empty p { margin: 0 auto; max-width: 460px; color: var(--cl-muted); font-size: 0.88rem; line-height: 1.5; }
+        .cl-note { font-size: 0.74rem; color: var(--cl-muted); line-height: 1.45; }
+        .cl-muted-cell { color: var(--cl-muted); }
+        @media (max-width: 720px) {
+            .cl-hero { grid-template-columns: 1fr; }
+            .cl-line-box { text-align: left; display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+            .cl-line-value { font-size: 2.4rem; }
+            .cl-grid-2, .cl-movers { grid-template-columns: minmax(0, 1fr); }
+            .cl-bubble-col { min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+            .cl-movers > div { min-width: 0; }
+            /* Keep the shared header cards inside the viewport on phones (width + padding). */
+            .description, .course-info, .view-menu,
+            .filter-container, .table-toolbar, .table-container { box-sizing: border-box; max-width: 100%; }
+            .cl-panel { width: 96%; }
+            table.cl-table { font-size: 0.76rem; }
+            table.cl-table td, table.cl-table th { padding: 0.36rem 0.32rem; }
+        }
     </style>
 </head>
 <body data-theme="light">
@@ -3522,6 +3691,7 @@
         </div>
     </div>
     <div id="propsTrendsStrip" class="props-trends-strip" style="display:none;" aria-label="Course and tournament trends"></div>
+    <div id="cutlinePanel" class="cl-panel" style="display:none;" aria-live="polite"></div>
     <div class="table-container">
         <table id="leaderboard" role="table">
             <thead>
@@ -13762,6 +13932,343 @@
         }
     </script>
 
+<script>
+/* Cut Line & Live Odds: projected cut line, bubble tracker, in-play probabilities, Live Movers. */
+(function () {
+    const CL_URL = 'https://raw.githubusercontent.com/925Sports/golf/main/live-cutline.json';
+    const CL_MARKETS = [
+        ['win', 'Win'], ['top_5', 'Top 5'], ['top_10', 'Top 10'], ['top_20', 'Top 20'], ['make_cut', 'Make Cut']
+    ];
+    let clData = null;
+    let clLoaded = false;
+    let clLoading = null;
+    let clBasis = 'round';
+    let clSearch = '';
+    let clSort = { key: 'pos', dir: 1 };
+    const clHidden = new Map();
+
+    function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+    function fmtPct(v) {
+        if (v == null || isNaN(v)) return '<span class="cl-muted-cell">—</span>';
+        if (v > 0 && v < 0.1) return '&lt;0.1%';
+        return Number(v).toFixed(1) + '%';
+    }
+    function mvHtml(d) {
+        if (d == null || isNaN(d)) return '<span class="cl-mv flat">·</span>';
+        if (Math.abs(d) < 0.05) return '<span class="cl-mv flat">–</span>';
+        const up = d > 0;
+        return '<span class="cl-mv ' + (up ? 'up' : 'down') + '">' + (up ? '▲' : '▼') + ' ' + Math.abs(d).toFixed(1) + '</span>';
+    }
+    function metricLabel(m) {
+        const f = CL_MARKETS.find(x => x[0] === m);
+        return f ? f[1] + ' %' : '';
+    }
+    function thruLabel(p) {
+        if (p.inactive) return p.pos || 'WD';
+        if (p.thru == null) return '—';
+        if (p.thru >= 18) return 'F';
+        if (p.thru === 0) return '—';
+        return String(p.thru);
+    }
+    function timeLabel(isoStr, fallback) {
+        if (isoStr) {
+            const d = new Date(isoStr);
+            if (!isNaN(d.getTime())) {
+                return d.toLocaleString(undefined, { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+            }
+        }
+        return fallback || '—';
+    }
+    function posNum(pos) {
+        const m = /^T?(\d+)/.exec(pos || '');
+        return m ? parseInt(m[1], 10) : 9999;
+    }
+
+    function loadCutline(force) {
+        if (clLoading && !force) return clLoading;
+        const panel = document.getElementById('cutlinePanel');
+        if (panel && !clLoaded) panel.innerHTML = '<div class="cl-card cl-empty"><p>Loading cut line and live odds…</p></div>';
+        clLoading = fetch(CL_URL + '?t=' + Date.now(), { cache: 'no-store' })
+            .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+            .then(d => { clData = d; clLoaded = true; renderCutline(); })
+            .catch(() => {
+                clLoaded = true;
+                if (!clData) clData = { status: 'idle', message: 'Cut line and live odds are not available yet. Check back once the next tournament is under way.' };
+                renderCutline();
+            });
+        return clLoading;
+    }
+
+    function setCutlineVisible(on) {
+        const panel = document.getElementById('cutlinePanel');
+        if (!panel) return;
+        const ids = ['propsTrendsStrip'];
+        const selectors = ['.filter-container', '.table-toolbar', '.table-container', '#contextBar', '#howToUse'];
+        if (on) {
+            selectors.forEach(sel => {
+                document.querySelectorAll(sel).forEach(el => {
+                    if (!clHidden.has(el)) clHidden.set(el, el.style.display);
+                    el.style.display = 'none';
+                });
+            });
+            ids.forEach(id => {
+                const el = document.getElementById(id);
+                if (el) { if (!clHidden.has(el)) clHidden.set(el, el.style.display); el.style.display = 'none'; }
+            });
+            panel.style.display = 'flex';
+            if (!clLoaded) loadCutline(); else renderCutline();
+        } else {
+            panel.style.display = 'none';
+            clHidden.forEach((disp, el) => { el.style.display = disp; });
+            clHidden.clear();
+        }
+    }
+
+    function emptyState(d) {
+        return '<div class="cl-card cl-empty" data-cl-state="idle">' +
+            '<div class="cl-empty-icon" aria-hidden="true">⛳</div>' +
+            '<h3>No live tournament right now</h3>' +
+            '<p>' + esc((d.message || '').replace(/^No live tournament right now\.\s*/, '') || 'The projected cut line, bubble tracker and in-play odds return when the next event begins.') + '</p>' +
+            (d.last_event ? '<p class="cl-note" style="margin-top:0.6rem;">Last event on the board: ' + esc(d.last_event) + '</p>' : '') +
+            '</div>';
+    }
+
+    function heroHtml(d) {
+        const cut = d.cut || {};
+        const isFinal = d.status === 'final';
+        let lineLabel, lineValue, rule;
+        if (!cut.has_cut) {
+            lineLabel = 'Cut';
+            lineValue = 'No cut';
+            rule = cut.rule_label || 'No 36-hole cut at this event';
+        } else {
+            lineLabel = cut.status === 'official' ? 'Cut line' : 'Projected cut line';
+            lineValue = cut.line_label || '—';
+            rule = cut.rule_label || '';
+        }
+        const statusTxt = isFinal ? 'Final' : ('Round ' + (d.round || '—'));
+        let stats = '';
+        if (cut.has_cut) {
+            stats += '<span class="cl-stat"><b>' + esc(cut.inside_count) + '</b> ' + (cut.status === 'official' ? 'made the cut' : 'inside the line') + '</span>';
+            stats += '<span class="cl-stat"><b>' + esc(cut.outside_count) + '</b> ' + (cut.status === 'official' ? 'missed the cut' : 'outside the line') + '</span>';
+            if (cut.status !== 'official') {
+                stats += '<span class="cl-stat">Bubble: within <b>±' + esc((d.bubble && d.bubble.width) || 2) + '</b> strokes</span>';
+            }
+        }
+        stats += '<span class="cl-stat">Updated <b>' + esc(timeLabel(d.feed_updated_utc, d.feed_updated)) + '</b></span>';
+        return '<div class="cl-card cl-hero" data-cl-state="' + esc(d.status) + '">' +
+            '<div><div class="cl-kicker">Cut Line &amp; Live Odds · ' + esc(statusTxt) + '</div>' +
+            '<h3>' + esc(d.event || 'Tournament') + '</h3>' +
+            '<div class="cl-sub">' + (cut.has_cut ? (cut.status === 'official' ? 'The cut is official.' : 'Projected from current scores; ties on the line are inside.') : 'Every player plays all four rounds.') + '</div>' +
+            '<div class="cl-stats">' + stats + '</div></div>' +
+            '<div class="cl-line-box"><div class="cl-line-label">' + esc(lineLabel) + '</div>' +
+            '<div class="cl-line-value" id="clLineValue">' + esc(lineValue) + '</div>' +
+            '<div class="cl-line-rule">' + esc(rule) + '</div></div></div>';
+    }
+
+    function bubbleTable(list, cut) {
+        if (!list || !list.length) return '<p class="cl-note">No players in this range.</p>';
+        const showCut = cut && cut.has_cut && cut.status !== 'official';
+        const weekend = cut && cut.status === 'official' && list.some(p => p.cut_score_label != null);
+        let h = '<table class="cl-mini"><thead><tr><th>Pos</th><th>Player</th><th class="num">' + (weekend ? '36-hole' : 'Score') + '</th><th class="num">Thru</th>' +
+            (showCut ? '<th class="num">Holes to cut</th><th class="num">Make cut</th>' : '') + '</tr></thead><tbody>';
+        list.forEach(p => {
+            h += '<tr><td>' + esc(p.pos) + '</td><td class="cl-name">' + esc(p.name) + '</td><td class="num">' + esc(weekend ? (p.cut_score_label || p.score_label) : p.score_label) + '</td>' +
+                '<td class="num">' + esc(thruLabel(p)) + '</td>' +
+                (showCut ? '<td class="num">' + esc(p.holes_left_cut == null ? '—' : p.holes_left_cut) + '</td><td class="num">' + fmtPct(p.make_cut) + '</td>' : '') +
+                '</tr>';
+        });
+        return h + '</tbody></table>';
+    }
+
+    function bubbleHtml(d) {
+        const cut = d.cut || {};
+        if (!cut.has_cut) return '';
+        const b = d.bubble || { inside: [], outside: [] };
+        const official = cut.status === 'official';
+        return '<div class="cl-card"><div class="cl-section-title"><h4>' + (official ? 'Around the cut line' : 'Cut bubble') + '</h4>' +
+            '<span>Players within ' + esc(b.width || 2) + ' strokes of ' + esc(cut.line_label || 'the line') + '</span></div>' +
+            '<div class="cl-grid-2">' +
+            '<div class="cl-bubble-col in"><h5>Inside the bubble · ' + (b.inside || []).length + '</h5>' + bubbleTable(b.inside, cut) + '</div>' +
+            '<div class="cl-bubble-col out"><h5>Outside the bubble · ' + (b.outside || []).length + '</h5>' + bubbleTable(b.outside, cut) + '</div>' +
+            '</div></div>';
+    }
+
+    function moverItem(m, dir) {
+        return '<div class="cl-mover ' + dir + '"><div style="min-width:0"><div class="nm">' + esc(m.name) + '</div>' +
+            '<div class="meta">' + esc(m.pos) + ' · ' + esc(m.score_label) + ' · now ' + (m.value == null ? '—' : Number(m.value).toFixed(1) + '%') + '</div></div>' +
+            '<div class="chg">' + (dir === 'up' ? '▲ +' : '▼ −') + Math.abs(m.change).toFixed(1) + '</div></div>';
+    }
+
+    function moversHtml(d) {
+        const mv = d.movers || {};
+        const risers = mv.risers || [], fallers = mv.fallers || [];
+        const basisTxt = mv.basis === 'move_round'
+            ? 'since ' + ((d.movement && d.movement.round_baseline_label) || 'round start')
+            : 'since the previous update';
+        let body;
+        if (!risers.length && !fallers.length) {
+            const hasBaseline = d.movement && (d.movement.previous_snapshot || d.movement.round_baseline);
+            body = '<p class="cl-note">' + (hasBaseline
+                ? 'No big swings ' + esc(basisTxt) + '. Movers appear here when a player\'s ' + esc(metricLabel(mv.metric) || 'probability') + ' moves by ' + esc(mv.threshold || '') + ' points or more.'
+                : 'Movement tracking starts after the next live update.') + '</p>';
+        } else {
+            body = '<div class="cl-movers">' +
+                '<div><div class="cl-mover-head up">Risers</div><div class="cl-mover-list">' + (risers.length ? risers.map(m => moverItem(m, 'up')).join('') : '<p class="cl-note">No notable risers.</p>') + '</div></div>' +
+                '<div><div class="cl-mover-head down">Fallers</div><div class="cl-mover-list">' + (fallers.length ? fallers.map(m => moverItem(m, 'down')).join('') : '<p class="cl-note">No notable fallers.</p>') + '</div></div>' +
+                '</div>';
+        }
+        const strip = risers.concat(fallers).sort((a, b) => Math.abs(b.change) - Math.abs(a.change)).slice(0, 8);
+        const stripHtml = strip.length ? '<div class="cl-strip" style="margin-bottom:0.7rem;">' + strip.map(m =>
+            '<div class="cl-chip"><span class="nm">' + esc(m.name) + '</span><span class="' + (m.change > 0 ? 'cl-mv up' : 'cl-mv down') + '">' +
+            (m.change > 0 ? '▲ +' : '▼ −') + Math.abs(m.change).toFixed(1) + ' ' + esc(metricLabel(m.metric)) + '</span></div>').join('') + '</div>' : '';
+        return '<div class="cl-card" id="clMovers"><div class="cl-section-title"><h4>Live Movers</h4>' +
+            '<span>Biggest ' + esc(metricLabel(mv.metric) || 'probability') + ' swings ' + esc(basisTxt) + '</span></div>' +
+            stripHtml + body + '</div>';
+    }
+
+    function badge(p, cut) {
+        if (p.inactive) return '<span class="cl-badge danger">' + esc(p.pos || 'WD') + '</span>';
+        if (!cut || !cut.has_cut) return '';
+        if (p.bubble === 'inside') return '<span class="cl-badge inside">Bubble</span>';
+        if (p.bubble === 'outside') return '<span class="cl-badge outside">Bubble</span>';
+        if (p.cut_pos === 'inside') return '<span class="cl-badge safe">' + (cut.status === 'official' ? 'Made cut' : 'Inside') + '</span>';
+        if (p.cut_pos === 'outside') return '<span class="cl-badge danger">' + (cut.status === 'official' ? 'Missed cut' : 'Outside') + '</span>';
+        return '';
+    }
+
+    function sortedPlayers(d) {
+        let rows = (d.players || []).slice();
+        if (clSearch) {
+            const q = clSearch.toLowerCase();
+            rows = rows.filter(p => (p.name || '').toLowerCase().includes(q));
+        }
+        const k = clSort.key, dir = clSort.dir;
+        rows.sort((a, b) => {
+            let va, vb;
+            if (k === 'pos') { va = a.inactive ? 99999 : posNum(a.pos); vb = b.inactive ? 99999 : posNum(b.pos); }
+            else if (k === 'name') { va = a.name || ''; vb = b.name || ''; return dir * va.localeCompare(vb); }
+            else if (k === 'score') { va = a.score == null ? 99 : a.score; vb = b.score == null ? 99 : b.score; }
+            else { va = a[k] == null ? -1 : a[k]; vb = b[k] == null ? -1 : b[k]; }
+            if (va === vb) return posNum(a.pos) - posNum(b.pos);
+            return dir * (va > vb ? 1 : -1);
+        });
+        return rows;
+    }
+
+    function tableHtml(d) {
+        const cut = d.cut || {};
+        const basisKey = clBasis === 'round' ? 'move_round' : 'move_prev';
+        const mv = d.movement || {};
+        const basisLabel = clBasis === 'round'
+            ? (mv.round_baseline_label ? 'since ' + mv.round_baseline_label : 'since round start')
+            : 'since previous update';
+        const showCutCols = cut.has_cut;
+        const rows = sortedPlayers(d);
+        const arrow = key => clSort.key === key ? (clSort.dir > 0 ? ' ▲' : ' ▼') : '';
+        let h = '<div class="cl-card"><div class="cl-section-title"><h4>Live win odds &amp; finish probabilities</h4>' +
+            '<div class="cl-controls"><div class="cl-toggle" role="group" aria-label="Movement basis">' +
+            '<button type="button" data-cl-basis="round" class="' + (clBasis === 'round' ? 'active' : '') + '">Since round start</button>' +
+            '<button type="button" data-cl-basis="prev" class="' + (clBasis === 'prev' ? 'active' : '') + '">Since last update</button></div>' +
+            '<input type="search" class="cl-search" id="clSearch" placeholder="Find a player" value="' + esc(clSearch) + '" aria-label="Find a player"></div></div>';
+        h += '<div class="cl-table-wrap"><table class="cl-table"><thead><tr>' +
+            '<th class="l" data-cl-sort="pos">Pos' + arrow('pos') + '</th><th class="l" data-cl-sort="name">Player' + arrow('name') + '</th>' +
+            '<th data-cl-sort="score">Score' + arrow('score') + '</th><th>Thru</th>' +
+            (showCutCols ? '<th>Holes to cut</th><th class="l">Cut</th>' : '<th>Holes left</th>') +
+            CL_MARKETS.filter(m => showCutCols || m[0] !== 'make_cut').map(m => '<th data-cl-sort="' + m[0] + '">' + m[1] + ' %' + arrow(m[0]) + '</th>').join('') +
+            '</tr></thead><tbody>';
+        let cutDrawn = false;
+        const positional = clSort.key === 'pos' && clSort.dir === 1 && !clSearch;
+        rows.forEach(p => {
+            if (positional && showCutCols && !cutDrawn && p.cut_pos === 'outside' && !p.inactive) {
+                cutDrawn = true;
+                h += '<tr class="cl-cut-row"><td class="l" colspan="' + (showCutCols ? 11 : 10) + '"><span class="cl-cut-tag">' +
+                    (cut.status === 'official' ? 'Cut line ' : 'Projected cut ') + esc(cut.line_label || '') + ' · ' + esc(cut.rule_label || '') + '</span></td></tr>';
+            }
+            const mvsrc = p[basisKey] || {};
+            h += '<tr><td class="l">' + esc(p.pos) + '</td><td class="l cl-name">' + esc(p.name) + '</td>' +
+                '<td>' + esc(p.score_label) + '</td><td>' + esc(thruLabel(p)) + '</td>' +
+                (showCutCols ? '<td>' + (p.inactive ? '—' : esc(p.holes_left_cut)) + '</td><td class="l">' + badge(p, cut) + '</td>'
+                             : '<td>' + (p.inactive ? '—' : esc(p.holes_left_event)) + '</td>') +
+                CL_MARKETS.filter(m => showCutCols || m[0] !== 'make_cut').map(m =>
+                    '<td><span class="cl-prob"><span>' + fmtPct(p[m[0]]) + '</span>' + mvHtml(mvsrc[m[0]]) + '</span></td>').join('') +
+                '</tr>';
+        });
+        if (!rows.length) h += '<tr><td class="l" colspan="11">No players match.</td></tr>';
+        h += '</tbody></table></div>';
+        const src = d.prob_sources || {};
+        const modelled = CL_MARKETS.filter(m => src[m[0]] === 'model').map(m => m[1]);
+        h += '<p class="cl-note" style="margin:0.6rem 0 0;">Arrows show the change in percentage points ' + esc(basisLabel) + '. ' +
+            (modelled.length ? esc(modelled.join(', ')) + ' probabilities are estimated from current scores and holes remaining. ' : '') +
+            'Probabilities are estimates, not guarantees.</p></div>';
+        return h;
+    }
+
+    function renderCutline() {
+        const panel = document.getElementById('cutlinePanel');
+        if (!panel || !clData) return;
+        const d = clData;
+        if (d.status !== 'live' && d.status !== 'final') {
+            panel.innerHTML = emptyState(d);
+            return;
+        }
+        panel.innerHTML = heroHtml(d) + moversHtml(d) + bubbleHtml(d) + tableHtml(d);
+        panel.querySelectorAll('[data-cl-basis]').forEach(btn => btn.addEventListener('click', () => {
+            clBasis = btn.getAttribute('data-cl-basis');
+            renderCutline();
+        }));
+        panel.querySelectorAll('[data-cl-sort]').forEach(th => th.addEventListener('click', () => {
+            const key = th.getAttribute('data-cl-sort');
+            if (clSort.key === key) clSort.dir = -clSort.dir;
+            else clSort = { key: key, dir: (key === 'pos' || key === 'name' || key === 'score') ? 1 : -1 };
+            renderCutline();
+        }));
+        const search = document.getElementById('clSearch');
+        if (search) search.addEventListener('input', () => {
+            clSearch = search.value || '';
+            const pos = search.selectionStart;
+            renderCutline();
+            const again = document.getElementById('clSearch');
+            if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) { /* ignore */ } }
+        });
+    }
+
+    function install() {
+        const menu = document.querySelector('.view-menu');
+        if (menu && !menu.querySelector('[data-cl-tab]')) {
+            const btn = document.createElement('button');
+            btn.className = 'view-button';
+            btn.setAttribute('data-cl-tab', '1');
+            btn.setAttribute('onclick', "switchView('cutline')");
+            btn.textContent = 'Cut Line & Odds';
+            const anchor = menu.querySelector('.view-button[onclick="switchView(\'betting\')"]');
+            if (anchor) menu.insertBefore(btn, anchor); else menu.appendChild(btn);
+        }
+        if (typeof window.switchView === 'function' && !window.switchView._clWrapped) {
+            const orig = window.switchView;
+            const wrapped = function (view) {
+                const r = orig.apply(this, arguments);
+                try { setCutlineVisible(view === 'cutline'); } catch (e) { console.warn('cut line view', e); }
+                return r;
+            };
+            wrapped._clWrapped = true;
+            window.switchView = wrapped;
+        }
+        // Refresh the panel every 5 minutes while it is open
+        setInterval(() => {
+            const panel = document.getElementById('cutlinePanel');
+            if (panel && panel.style.display !== 'none') loadCutline(true);
+        }, 5 * 60 * 1000);
+        try {
+            if ((location.hash || '').toLowerCase() === '#cutline' && typeof window.switchView === 'function') window.switchView('cutline');
+        } catch (e) { /* ignore */ }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', install); else install();
+    window.CutlinePanel = { load: loadCutline, render: renderCutline, get data() { return clData; } };
+})();
+</script>
 <script>
 (function () {
   var params = new URLSearchParams(window.location.search);
