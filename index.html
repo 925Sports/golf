@@ -3321,7 +3321,12 @@
             .cl-hero { grid-template-columns: 1fr; }
             .cl-line-box { text-align: left; display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
             .cl-line-value { font-size: 2.4rem; }
-            .cl-grid-2, .cl-movers { grid-template-columns: 1fr; }
+            .cl-grid-2, .cl-movers { grid-template-columns: minmax(0, 1fr); }
+            .cl-bubble-col { min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+            .cl-movers > div { min-width: 0; }
+            /* Keep the shared header cards inside the viewport on phones (width + padding). */
+            .description, .course-info, .view-menu,
+            .filter-container, .table-toolbar, .table-container { box-sizing: border-box; max-width: 100%; }
             .cl-panel { width: 96%; }
             table.cl-table { font-size: 0.76rem; }
             table.cl-table td, table.cl-table th { padding: 0.36rem 0.32rem; }
@@ -14025,7 +14030,7 @@
         return '<div class="cl-card cl-empty" data-cl-state="idle">' +
             '<div class="cl-empty-icon" aria-hidden="true">⛳</div>' +
             '<h3>No live tournament right now</h3>' +
-            '<p>' + esc(d.message || 'The projected cut line, bubble tracker and in-play odds return when the next event begins.') + '</p>' +
+            '<p>' + esc((d.message || '').replace(/^No live tournament right now\.\s*/, '') || 'The projected cut line, bubble tracker and in-play odds return when the next event begins.') + '</p>' +
             (d.last_event ? '<p class="cl-note" style="margin-top:0.6rem;">Last event on the board: ' + esc(d.last_event) + '</p>' : '') +
             '</div>';
     }
@@ -14066,10 +14071,11 @@
     function bubbleTable(list, cut) {
         if (!list || !list.length) return '<p class="cl-note">No players in this range.</p>';
         const showCut = cut && cut.has_cut && cut.status !== 'official';
-        let h = '<table class="cl-mini"><thead><tr><th>Pos</th><th>Player</th><th class="num">Score</th><th class="num">Thru</th>' +
+        const weekend = cut && cut.status === 'official' && list.some(p => p.cut_score_label != null);
+        let h = '<table class="cl-mini"><thead><tr><th>Pos</th><th>Player</th><th class="num">' + (weekend ? '36-hole' : 'Score') + '</th><th class="num">Thru</th>' +
             (showCut ? '<th class="num">Holes to cut</th><th class="num">Make cut</th>' : '') + '</tr></thead><tbody>';
         list.forEach(p => {
-            h += '<tr><td>' + esc(p.pos) + '</td><td class="cl-name">' + esc(p.name) + '</td><td class="num">' + esc(p.score_label) + '</td>' +
+            h += '<tr><td>' + esc(p.pos) + '</td><td class="cl-name">' + esc(p.name) + '</td><td class="num">' + esc(weekend ? (p.cut_score_label || p.score_label) : p.score_label) + '</td>' +
                 '<td class="num">' + esc(thruLabel(p)) + '</td>' +
                 (showCut ? '<td class="num">' + esc(p.holes_left_cut == null ? '—' : p.holes_left_cut) + '</td><td class="num">' + fmtPct(p.make_cut) + '</td>' : '') +
                 '</tr>';
