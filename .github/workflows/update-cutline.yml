@@ -1,0 +1,56 @@
+name: Update Cut Line & Live Odds
+
+on:
+  schedule:
+    # Tournament rounds, daytime US Central. Times are UTC; the windows cover
+    # both CDT (UTC-5) and CST (UTC-6).
+    # Thu-Sun, 11:00-23:45 UTC = 6 AM-6:45 PM CDT / 5 AM-5:45 PM CST
+    - cron: '*/15 11-23 * * 4-6,0'
+    # Fri-Mon, 00:00-04:45 UTC = 7 PM-11:45 PM CDT / 6 PM-10:45 PM CST (Thu-Sun evenings)
+    - cron: '*/15 0-4 * * 5,6,0,1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# All golf workflows push to main; run them one at a time so they can't race
+# each other. A run already in progress finishes; newer runs wait.
+concurrency:
+  group: golf-main
+  cancel-in-progress: false
+
+jobs:
+  update-cutline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build cut line, bubble and in-play odds
+        env:
+          # Optional. When set, live in-play predictions are queried directly.
+          # When unset, the copies synced by 925Sports/pga-tour-data are used.
+          DATAGOLF_API_KEY: ${{ secrets.DATAGOLF_API_KEY }}
+        run: |
+          set -euo pipefail
+          python scripts/build_cutline.py
+          ls -lh live-cutline.json live-cutline-history.csv
+
+      - name: Commit and push if changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Both files are overwritten in place, so each refresh is one small commit.
+          git add live-cutline.json live-cutline-history.csv
+          if git diff --staged --quiet; then
+            echo "No changes - cut line and live odds are already up to date"
+            exit 0
+          fi
+          git commit -m "Auto-update live cut line and in-play odds"
+          bash scripts/safe_push.sh live-cutline.json live-cutline-history.csv
