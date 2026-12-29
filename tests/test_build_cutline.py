@@ -282,3 +282,41 @@ def test_panel_markup_is_white_label():
     for word in ("data golf", "datagolf", "espn", "open-meteo"):
         assert word not in panel
     assert 'id="cutlinePanel"' in html
+
+
+def test_round3_bubble_follows_official_cut_result(out):
+    sequence(out, R2_SEQ)
+    d = bc.run(out, utc("2026-06-13T19:00:00Z"), fixture_dir=FX / "r3")
+    for side in ("inside", "outside"):
+        for b in d["bubble"][side]:
+            assert b["cut_pos"] == side
+            assert "cut_score_label" in b
+
+
+def test_round3_uses_exact_36_hole_scores_from_round_scores(out, tmp_path):
+    sequence(out, R2_SEQ)
+    base = tmp_path / "r3x"
+    shutil.copytree(FX / "r3", base)
+    p = base / "dg_in_play.csv"
+    rows = list(csv.DictReader(open(p)))
+    # Give every player round scores whose 36-hole total (par 71) matches the CUT flags.
+    # Par 72 course: 36-hole totals are +3 for players who missed the cut, -1 for those who made it.
+    for r in rows:
+        r["R1"] = "72"
+        r["R2"] = "75" if r["current_pos"] == "CUT" else "71"
+        if r["current_pos"] == "CUT":
+            r["round"], r["thru"], r["current_score"] = "2", "18", "3"
+    waiting = next(r for r in rows if r["current_pos"] != "CUT")
+    waiting["round"], waiting["thru"], waiting["current_score"] = "3", "0", "-1"
+    with open(p, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+        w.writeheader()
+        w.writerows(rows)
+    d = bc.run(out, utc("2026-06-13T19:00:00Z"), fixture_dir=base)
+    assert d["cut"]["line_basis"] == "round_scores"
+    made = sorted(bc.scores_after_36(bc.normalise_players(rows)[0], 3).values())
+    assert d["cut"]["line"] == made[64]
+    for pl in d["players"]:
+        if pl["inactive"]:
+            continue
+        assert pl["cut_score_label"] == ("+3" if pl["pos"] == "CUT" else "-1")
